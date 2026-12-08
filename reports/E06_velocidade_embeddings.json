@@ -1,0 +1,22 @@
+{
+  "torch": "2.6.0+cu124",
+  "gpu": "NVIDIA GeForce GTX 1660 SUPER",
+  "chunks_amostra": 200,
+  "configs": {
+    "CPU fp32": {
+      "batch": 32,
+      "chunks_por_s": 3.1,
+      "min_para_20216": 108.9
+    },
+    "GPU fp32": {
+      "batch": 32,
+      "chunks_por_s": 113.7,
+      "min_para_20216": 3.0
+    },
+    "GPU fp16": {
+      "batch": 64,
+      "chunks_por_s": 27.0,
+      "min_para_20216": 12.5
+    }
+  }
+}

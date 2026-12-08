@@ -1,0 +1,8 @@
+# Python 3.11. torch com CUDA: pip install torch==2.6.0 --index-url https://download.pytorch.org/whl/cu124
+numpy==2.4.6
+scipy==1.17.1
+scikit-learn==1.9.1
+sentence-transformers==6.3.0
+matplotlib==3.11.2
+psutil==7.2.2
+qdrant-client==1.20.0

@@ -1,0 +1,14 @@
+# dados reais e artefatos regeneraveis (rode scripts/download_data.py e scripts/exp_E10_E14_recall_numpy.py)
+data/raw/
+data/index/
+data/qdrant/
+reports/raw/
+reports/tmp*/
+__pycache__/
+*.pyc
+
+# pesos de adaptadores LoRA (refazer com os scripts de treino)
+*.safetensors
+# chave da avaliacao cega e planilha de perguntas do usuario (nao publicar)
+*CHAVE_nao_abrir*
+avaliacao_humana/perguntas_usuario.xlsx

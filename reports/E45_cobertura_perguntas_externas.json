@@ -1,0 +1,599 @@
+{
+ "n": 84,
+ "faixas": {
+  "alta >=0.90": 10,
+  "media 0.85-0.90": 74,
+  "baixa <0.85": 0
+ },
+ "mediana": 0.882,
+ "linhas": [
+  {
+   "id": "A01",
+   "pergunta": "Quem está obrigado a apresentar a Declaração de Ajuste Anual do Imposto de Renda?",
+   "sim": 0.887,
+   "mais_parecida_numero": "174",
+   "mais_parecida": "NÃO RESIDENTE - APRESENTAÇÃO DA DECLARAÇÃO DE AJUSTE ANUAL"
+  },
+  {
+   "id": "A02",
+   "pergunta": "Quais critérios determinam a obrigatoriedade de entrega da declaração?",
+   "sim": 0.862,
+   "mais_parecida_numero": "035",
+   "mais_parecida": "MEIOS DE TRANSMISSÃO DA DECLARAÇÃO"
+  },
+  {
+   "id": "A03",
+   "pergunta": "Quais rendimentos devem ser considerados na declaração anual?",
+   "sim": 0.87,
+   "mais_parecida_numero": "293",
+   "mais_parecida": "RESTITUIÇÃO DO IMPOSTO SOBRE A RENDA"
+  },
+  {
+   "id": "A04",
+   "pergunta": "Como devem ser declarados os rendimentos recebidos de pessoas físicas?",
+   "sim": 0.89,
+   "mais_parecida_numero": "113",
+   "mais_parecida": "BASES DA TRIBUTAÇÃO DA PESSOA FÍSICA"
+  },
+  {
+   "id": "A05",
+   "pergunta": "Como devem ser declarados os rendimentos recebidos de pessoas jurídicas?",
+   "sim": 0.881,
+   "mais_parecida_numero": "148",
+   "mais_parecida": "RENDIMENTOS RECEBIDOS DE ORGANIZAÇÕES INTERNACIONAIS POR RESIDENTES NO BRASIL"
+  },
+  {
+   "id": "A06",
+   "pergunta": "Quais rendimentos são considerados isentos e não tributáveis?",
+   "sim": 0.896,
+   "mais_parecida_numero": "708",
+   "mais_parecida": "RENDIMENTOS ISENTOS OU TRIBUTADOS À ALIQUOTA ZERO"
+  },
+  {
+   "id": "A07",
+   "pergunta": "Quais rendimentos estão sujeitos à tributação exclusiva ou definitiva?",
+   "sim": 0.891,
+   "mais_parecida_numero": "708",
+   "mais_parecida": "RENDIMENTOS ISENTOS OU TRIBUTADOS À ALIQUOTA ZERO"
+  },
+  {
+   "id": "A08",
+   "pergunta": "Como declarar rendimentos recebidos acumuladamente?",
+   "sim": 0.902,
+   "mais_parecida_numero": "019",
+   "mais_parecida": "RENDIMENTOS RECEBIDOS ACUMULADAMENTE (RRA)"
+  },
+  {
+   "id": "A09",
+   "pergunta": "Como devem ser declarados os rendimentos provenientes do exterior?",
+   "sim": 0.909,
+   "mais_parecida_numero": "461",
+   "mais_parecida": "APLICAÇÃO FINANCEIRA NO EXTERIOR - COMO DECLARAR"
+  },
+  {
+   "id": "A10",
+   "pergunta": "Como funciona a tributação dos rendimentos provenientes de aplicações financeiras?",
+   "sim": 0.89,
+   "mais_parecida_numero": "705",
+   "mais_parecida": "COMPENSAÇÃO DO IMPOSTO SOBRE A RENDA RETIDO NA FONTE EM APLICAÇÃO FINANCEIRA"
+  },
+  {
+   "id": "A11",
+   "pergunta": "Como declarar valores recebidos por meio de aluguel de imóveis?",
+   "sim": 0.879,
+   "mais_parecida_numero": "568",
+   "mais_parecida": "ATUALIZAÇÃO DO VALOR DE IMÓVEL"
+  },
+  {
+   "id": "A12",
+   "pergunta": "Quais despesas podem ser utilizadas como deduções na declaração?",
+   "sim": 0.886,
+   "mais_parecida_numero": "443",
+   "mais_parecida": "DEDUÇÕES DO IMPOSTO — DESCONTO SIMPLIFICADO"
+  },
+  {
+   "id": "A13",
+   "pergunta": "Quais são as regras para dedução de despesas médicas?",
+   "sim": 0.899,
+   "mais_parecida_numero": "361",
+   "mais_parecida": "DESPESAS MÉDICAS DEDUTÍVEIS"
+  },
+  {
+   "id": "A14",
+   "pergunta": "Quais são as regras para dedução de despesas com educação?",
+   "sim": 0.869,
+   "mais_parecida_numero": "442",
+   "mais_parecida": "DEDUÇÕES DO IMPOSTO DEVIDO - INCENTIVOS"
+  },
+  {
+   "id": "A15",
+   "pergunta": "Como funciona a dedução de contribuições previdenciárias?",
+   "sim": 0.889,
+   "mais_parecida_numero": "333",
+   "mais_parecida": "CONTRIBUIÇÃO PREVIDENCIÁRIA DE DEPENDENTE"
+  },
+  {
+   "id": "A16",
+   "pergunta": "Quais são as condições para declarar dependentes?",
+   "sim": 0.878,
+   "mais_parecida_numero": "099",
+   "mais_parecida": "DEPENDENTES"
+  },
+  {
+   "id": "A17",
+   "pergunta": "Como declarar um dependente que também possui rendimentos próprios?",
+   "sim": 0.877,
+   "mais_parecida_numero": "333",
+   "mais_parecida": "CONTRIBUIÇÃO PREVIDENCIÁRIA DE DEPENDENTE"
+  },
+  {
+   "id": "A18",
+   "pergunta": "Como funciona a declaração de pensão alimentícia?",
+   "sim": 0.894,
+   "mais_parecida_numero": "341",
+   "mais_parecida": "PENSÃO ALIMENTÍCIA — RELAÇÃO DE DEPENDÊNCIA"
+  },
+  {
+   "id": "A19",
+   "pergunta": "Como devem ser declarados bens e direitos adquiridos durante o ano-calendário?",
+   "sim": 0.883,
+   "mais_parecida_numero": "504",
+   "mais_parecida": "VENDA DE PROPRIEDADE RURAL DURANTE O ANO-CALENDÁRIO"
+  },
+  {
+   "id": "A20",
+   "pergunta": "Como declarar a venda de um imóvel?",
+   "sim": 0.875,
+   "mais_parecida_numero": "577",
+   "mais_parecida": "IMÓVEL VENDIDO EM PARTES, EM DATAS DIFERENTES"
+  },
+  {
+   "id": "A21",
+   "pergunta": "Quais são as regras de tributação sobre ganho de capital?",
+   "sim": 0.908,
+   "mais_parecida_numero": "560",
+   "mais_parecida": "ISENÇÕES DO GANHO DE CAPITAL"
+  },
+  {
+   "id": "A22",
+   "pergunta": "Como declarar operações realizadas na bolsa de valores?",
+   "sim": 0.898,
+   "mais_parecida_numero": "678",
+   "mais_parecida": "OPERAÇÕES EM BOLSA - DEDUÇÕES"
+  },
+  {
+   "id": "A23",
+   "pergunta": "Como devem ser declarados investimentos no exterior?",
+   "sim": 0.92,
+   "mais_parecida_numero": "461",
+   "mais_parecida": "APLICAÇÃO FINANCEIRA NO EXTERIOR - COMO DECLARAR"
+  },
+  {
+   "id": "A24",
+   "pergunta": "Como funciona a declaração de saldos bancários e aplicações financeiras?",
+   "sim": 0.883,
+   "mais_parecida_numero": "461",
+   "mais_parecida": "APLICAÇÃO FINANCEIRA NO EXTERIOR - COMO DECLARAR"
+  },
+  {
+   "id": "A25",
+   "pergunta": "Quais são as consequências de omitir rendimentos na declaração?",
+   "sim": 0.863,
+   "mais_parecida_numero": "293",
+   "mais_parecida": "RESTITUIÇÃO DO IMPOSTO SOBRE A RENDA"
+  },
+  {
+   "id": "A26",
+   "pergunta": "Qual legislação fundamenta a obrigatoriedade de apresentação da declaração do IRPF?",
+   "sim": 0.856,
+   "mais_parecida_numero": "198",
+   "mais_parecida": "FONTE PAGADORA QUE ASSUME O ÔNUS DO IMPOSTO"
+  },
+  {
+   "id": "A27",
+   "pergunta": "Quais dispositivos legais regulamentam a dedução de despesas médicas?",
+   "sim": 0.891,
+   "mais_parecida_numero": "361",
+   "mais_parecida": "DESPESAS MÉDICAS DEDUTÍVEIS"
+  },
+  {
+   "id": "A28",
+   "pergunta": "Qual é a fundamentação legal para a isenção de determinados rendimentos?",
+   "sim": 0.879,
+   "mais_parecida_numero": "359",
+   "mais_parecida": "PENSÃO DESCONTADA DE RENDIMENTOS ISENTOS"
+  },
+  {
+   "id": "A29",
+   "pergunta": "Quais dispositivos legais regulamentam a tributação de ganhos de capital?",
+   "sim": 0.891,
+   "mais_parecida_numero": "560",
+   "mais_parecida": "ISENÇÕES DO GANHO DE CAPITAL"
+  },
+  {
+   "id": "101",
+   "pergunta": "Como deve ser declarada a transferência de um imóvel recebido por herança?",
+   "sim": 0.891,
+   "mais_parecida_numero": "498",
+   "mais_parecida": "HERANÇA DE IMÓVEL RURAL COM PREJUÍZOS"
+  },
+  {
+   "id": "102",
+   "pergunta": "Como declarar um imóvel adquirido em conjunto por duas pessoas?",
+   "sim": 0.883,
+   "mais_parecida_numero": "258",
+   "mais_parecida": "EQUIPARAÇÃO A PESSOA JURÍDICA - OPERAÇÕES IMOBILIÁRIAS - DESTINO DO ATIVO"
+  },
+  {
+   "id": "103",
+   "pergunta": "Como declarar valores recebidos em decorrência de uma ação judicial trabalhista?",
+   "sim": 0.876,
+   "mais_parecida_numero": "322",
+   "mais_parecida": "RESPONSABILIDADE PELO RECOLHIMENTO - IMPOSTO NÃO RETIDO POR DECISÃO JUDICIAL"
+  },
+  {
+   "id": "104",
+   "pergunta": "Como devem ser declarados valores recebidos em processos judiciais de natureza previdenciária?",
+   "sim": 0.88,
+   "mais_parecida_numero": "525",
+   "mais_parecida": "VALORES RECEBIDOS DE ÓRGÃOS PÚBLICOS"
+  },
+  {
+   "id": "105",
+   "pergunta": "Qual é o tratamento tributário de indenizações recebidas por pessoas físicas?",
+   "sim": 0.888,
+   "mais_parecida_numero": "113",
+   "mais_parecida": "BASES DA TRIBUTAÇÃO DA PESSOA FÍSICA"
+  },
+  {
+   "id": "106",
+   "pergunta": "Como declarar valores recebidos a título de rescisão contratual?",
+   "sim": 0.871,
+   "mais_parecida_numero": "578",
+   "mais_parecida": "CONTRATO COM CLÁUSULA DE RESCISÃO"
+  },
+  {
+   "id": "107",
+   "pergunta": "Como funciona a tributação de valores recebidos por meio de doações?",
+   "sim": 0.901,
+   "mais_parecida_numero": "451",
+   "mais_parecida": "DOAÇÕES RECEBIDAS EM BENS MÓVEIS E IMÓVEIS"
+  },
+  {
+   "id": "108",
+   "pergunta": "Como declarar bens recebidos por doação com reserva de usufruto?",
+   "sim": 0.901,
+   "mais_parecida_numero": "451",
+   "mais_parecida": "DOAÇÕES RECEBIDAS EM BENS MÓVEIS E IMÓVEIS"
+  },
+  {
+   "id": "109",
+   "pergunta": "Como declarar a aquisição de um veículo financiado?",
+   "sim": 0.875,
+   "mais_parecida_numero": "469",
+   "mais_parecida": "IMÓVEL ADQUIRIDO/QUITADO COM O FUNDO DE GARANTIA DO TEMPO DE SERVIÇO (FGTS)"
+  },
+  {
+   "id": "110",
+   "pergunta": "Como declarar a venda de um veículo por valor superior ao custo de aquisição?",
+   "sim": 0.873,
+   "mais_parecida_numero": "469",
+   "mais_parecida": "IMÓVEL ADQUIRIDO/QUITADO COM O FUNDO DE GARANTIA DO TEMPO DE SERVIÇO (FGTS)"
+  },
+  {
+   "id": "111",
+   "pergunta": "Qual é o tratamento tributário de um imóvel adquirido antes do casamento e vendido durante o casamento?",
+   "sim": 0.881,
+   "mais_parecida_numero": "655",
+   "mais_parecida": "IMÓVEL ADQUIRIDO PELO SISTEMA FINANCEIRO DA HABITAÇÃO (SFH) OU EM CONSÓRCIO"
+  },
+  {
+   "id": "112",
+   "pergunta": "Como declarar bens compartilhados entre cônjuges que apresentam declarações separadas?",
+   "sim": 0.896,
+   "mais_parecida_numero": "449",
+   "mais_parecida": "BENS E DIREITOS COMUNS — DECLARAÇÃO EM SEPARADO"
+  },
+  {
+   "id": "113",
+   "pergunta": "Como declarar despesas médicas pagas por um contribuinte em benefício de um dependente?",
+   "sim": 0.891,
+   "mais_parecida_numero": "385",
+   "mais_parecida": "DESPESAS MÉDICAS COM PLANO DE SAÚDE - DECLARAÇÃO EM SEPARADO"
+  },
+  {
+   "id": "114",
+   "pergunta": "Como funciona a dedução de despesas médicas reembolsadas parcialmente por um plano de saúde?",
+   "sim": 0.894,
+   "mais_parecida_numero": "378",
+   "mais_parecida": "DESPESAS MÉDICAS - REEMBOLSO NO MESMO ANO-CALENDÁRIO"
+  },
+  {
+   "id": "115",
+   "pergunta": "Como declarar despesas com plano de saúde quando o pagamento é realizado por uma empresa?",
+   "sim": 0.896,
+   "mais_parecida_numero": "385",
+   "mais_parecida": "DESPESAS MÉDICAS COM PLANO DE SAÚDE - DECLARAÇÃO EM SEPARADO"
+  },
+  {
+   "id": "116",
+   "pergunta": "Como declarar rendimentos provenientes de atividades autônomas exercidas simultaneamente com um emprego formal?",
+   "sim": 0.883,
+   "mais_parecida_numero": "228",
+   "mais_parecida": "RENDIMENTOS DE EMPRÉSTIMOS"
+  },
+  {
+   "id": "117",
+   "pergunta": "Como funciona o recolhimento mensal obrigatório do Carnê-Leão?",
+   "sim": 0.898,
+   "mais_parecida_numero": "270",
+   "mais_parecida": "PAGAMENTO DO RECOLHIMENTO COMPLEMENTAR COM CÓDIGO DO CARNÊ-LEÃO"
+  },
+  {
+   "id": "118",
+   "pergunta": "Como declarar rendimentos recebidos de plataformas digitais?",
+   "sim": 0.863,
+   "mais_parecida_numero": "038",
+   "mais_parecida": "DECLARAÇÃO TRANSMITIDA COM A UTILIZAÇÃO DE CERTIFICADO DIGITAL"
+  },
+  {
+   "id": "119",
+   "pergunta": "Qual é o tratamento tributário dos rendimentos obtidos por meio de locação de imóveis por temporada?",
+   "sim": 0.879,
+   "mais_parecida_numero": "293",
+   "mais_parecida": "RESTITUIÇÃO DO IMPOSTO SOBRE A RENDA"
+  },
+  {
+   "id": "120",
+   "pergunta": "Como declarar valores recebidos por meio de aposentadoria e pensão simultaneamente?",
+   "sim": 0.881,
+   "mais_parecida_numero": "278",
+   "mais_parecida": "PENSIONISTA OU APOSENTADO MAIOR DE 65 ANOS - DEPENDENTE"
+  },
+  {
+   "id": "121",
+   "pergunta": "Quais são as regras aplicáveis à declaração de pessoas físicas residentes no Brasil que possuem patrimônio no exterior?",
+   "sim": 0.884,
+   "mais_parecida_numero": "129",
+   "mais_parecida": "RESIDENTE NO BRASIL - RENDIMENTOS DO EXTERIOR"
+  },
+  {
+   "id": "122",
+   "pergunta": "Como determinar a residência fiscal de uma pessoa que retorna ao Brasil depois de morar no exterior?",
+   "sim": 0.899,
+   "mais_parecida_numero": "129",
+   "mais_parecida": "RESIDENTE NO BRASIL - RENDIMENTOS DO EXTERIOR"
+  },
+  {
+   "id": "123",
+   "pergunta": "Qual é o tratamento tributário dos rendimentos recebidos por brasileiros residentes no exterior?",
+   "sim": 0.906,
+   "mais_parecida_numero": "148",
+   "mais_parecida": "RENDIMENTOS RECEBIDOS DE ORGANIZAÇÕES INTERNACIONAIS POR RESIDENTES NO BRASIL"
+  },
+  {
+   "id": "124",
+   "pergunta": "Como declarar valores mantidos em contas bancárias estrangeiras?",
+   "sim": 0.901,
+   "mais_parecida_numero": "461",
+   "mais_parecida": "APLICAÇÃO FINANCEIRA NO EXTERIOR - COMO DECLARAR"
+  },
+  {
+   "id": "125",
+   "pergunta": "Como funciona a tributação de aplicações financeiras mantidas em instituições financeiras no exterior?",
+   "sim": 0.893,
+   "mais_parecida_numero": "619",
+   "mais_parecida": "ISENÇÕES EM APLICAÇÕES FINANCEIRAS NO EXTERIOR"
+  },
+  {
+   "id": "126",
+   "pergunta": "Quais são as regras aplicáveis à declaração de participações societárias em empresas estrangeiras?",
+   "sim": 0.876,
+   "mais_parecida_numero": "461",
+   "mais_parecida": "APLICAÇÃO FINANCEIRA NO EXTERIOR - COMO DECLARAR"
+  },
+  {
+   "id": "127",
+   "pergunta": "Como declarar lucros e dividendos recebidos de empresas estrangeiras?",
+   "sim": 0.893,
+   "mais_parecida_numero": "461",
+   "mais_parecida": "APLICAÇÃO FINANCEIRA NO EXTERIOR - COMO DECLARAR"
+  },
+  {
+   "id": "128",
+   "pergunta": "Como funciona a compensação de imposto pago no exterior com o imposto devido no Brasil?",
+   "sim": 0.911,
+   "mais_parecida_numero": "139",
+   "mais_parecida": "IMPOSTO PAGO NO EXTERIOR – COMPENSAÇÃO/CONVERSÃO"
+  },
+  {
+   "id": "129",
+   "pergunta": "Quais são as regras de tributação aplicáveis a pessoas físicas que recebem rendimentos de diferentes fontes pagadoras?",
+   "sim": 0.888,
+   "mais_parecida_numero": "113",
+   "mais_parecida": "BASES DA TRIBUTAÇÃO DA PESSOA FÍSICA"
+  },
+  {
+   "id": "130",
+   "pergunta": "Como funciona a tributação de rendimentos provenientes de previdência privada?",
+   "sim": 0.875,
+   "mais_parecida_numero": "205",
+   "mais_parecida": "RESTITUIÇÃO DA CONTRIBUIÇÃO PREVIDENCIÁRIA"
+  },
+  {
+   "id": "131",
+   "pergunta": "Qual é a diferença tributária entre os regimes progressivo e regressivo da previdência complementar?",
+   "sim": 0.868,
+   "mais_parecida_numero": "186",
+   "mais_parecida": "BENEFÍCIOS DA PREVIDÊNCIA COMPLEMENTAR"
+  },
+  {
+   "id": "132",
+   "pergunta": "Como declarar valores recebidos de planos de previdência privada?",
+   "sim": 0.865,
+   "mais_parecida_numero": "525",
+   "mais_parecida": "VALORES RECEBIDOS DE ÓRGÃOS PÚBLICOS"
+  },
+  {
+   "id": "133",
+   "pergunta": "Como funciona a tributação de seguros com cobertura por sobrevivência?",
+   "sim": 0.865,
+   "mais_parecida_numero": "526",
+   "mais_parecida": "RECEBIMENTO DE SEGURO"
+  },
+  {
+   "id": "134",
+   "pergunta": "Quais são as regras para declaração de criptoativos?",
+   "sim": 0.902,
+   "mais_parecida_numero": "460",
+   "mais_parecida": "CRIPTOATIVOS - COMO DECLARAR"
+  },
+  {
+   "id": "135",
+   "pergunta": "Como declarar operações de compra, venda e permuta de criptomoedas?",
+   "sim": 0.861,
+   "mais_parecida_numero": "523",
+   "mais_parecida": "DEVOLUÇÃO DE COMPRAS"
+  },
+  {
+   "id": "136",
+   "pergunta": "Como funciona a tributação de ganhos obtidos com a venda de ativos digitais?",
+   "sim": 0.875,
+   "mais_parecida_numero": "558",
+   "mais_parecida": "OPERAÇÕES SUJEITAS À APURAÇÃO DO GANHO DE CAPITAL"
+  },
+  {
+   "id": "137",
+   "pergunta": "Como declarar rendimentos obtidos por meio de staking de criptoativos?",
+   "sim": 0.861,
+   "mais_parecida_numero": "460",
+   "mais_parecida": "CRIPTOATIVOS - COMO DECLARAR"
+  },
+  {
+   "id": "138",
+   "pergunta": "Como declarar valores recebidos por meio de plataformas de investimentos coletivos?",
+   "sim": 0.872,
+   "mais_parecida_numero": "651",
+   "mais_parecida": "TÍTULOS DE INVESTIMENTO COLETIVO"
+  },
+  {
+   "id": "139",
+   "pergunta": "Qual é o tratamento tributário de rendimentos provenientes de fundos imobiliários?",
+   "sim": 0.879,
+   "mais_parecida_numero": "293",
+   "mais_parecida": "RESTITUIÇÃO DO IMPOSTO SOBRE A RENDA"
+  },
+  {
+   "id": "140",
+   "pergunta": "Como declarar rendimentos e ganhos de capital provenientes de fundos de investimento?",
+   "sim": 0.89,
+   "mais_parecida_numero": "560",
+   "mais_parecida": "ISENÇÕES DO GANHO DE CAPITAL"
+  },
+  {
+   "id": "141",
+   "pergunta": "Quais são as consequências da entrega da declaração do IRPF após o prazo estabelecido?",
+   "sim": 0.868,
+   "mais_parecida_numero": "683",
+   "mais_parecida": "DAY TRADE - RESPONSÁVEL PELA RETENÇÃO DO IR"
+  },
+  {
+   "id": "142",
+   "pergunta": "Como funciona o cálculo da multa por atraso na entrega da declaração?",
+   "sim": 0.883,
+   "mais_parecida_numero": "025",
+   "mais_parecida": "MULTA POR ATRASO OU NÃO APRESENTAÇÃO - CONTRIBUINTE NÃO OBRIGADO A DECLARAR"
+  },
+  {
+   "id": "143",
+   "pergunta": "Como corrigir informações incorretas após a transmissão da declaração?",
+   "sim": 0.872,
+   "mais_parecida_numero": "054",
+   "mais_parecida": "DECLARAÇÃO DE BENS OU DE DÍVIDAS E ÔNUS - ERROS"
+  },
+  {
+   "id": "144",
+   "pergunta": "Quais são as diferenças entre declaração original e declaração retificadora?",
+   "sim": 0.888,
+   "mais_parecida_numero": "045",
+   "mais_parecida": "DECLARAÇÃO RETIFICADORA - ONDE APRESENTAR"
+  },
+  {
+   "id": "145",
+   "pergunta": "Em quais situações o contribuinte pode retificar uma declaração já processada?",
+   "sim": 0.877,
+   "mais_parecida_numero": "045",
+   "mais_parecida": "DECLARAÇÃO RETIFICADORA - ONDE APRESENTAR"
+  },
+  {
+   "id": "146",
+   "pergunta": "Como funciona o processamento da declaração pela Receita Federal?",
+   "sim": 0.859,
+   "mais_parecida_numero": "026",
+   "mais_parecida": "FORMAS DE PREENCHIMENTO DO IRPF 2024"
+  },
+  {
+   "id": "147",
+   "pergunta": "Quais são os principais motivos que levam uma declaração à malha fiscal?",
+   "sim": 0.853,
+   "mais_parecida_numero": "113",
+   "mais_parecida": "BASES DA TRIBUTAÇÃO DA PESSOA FÍSICA"
+  },
+  {
+   "id": "148",
+   "pergunta": "Como identificar inconsistências entre os rendimentos declarados e as informações das fontes pagadoras?",
+   "sim": 0.873,
+   "mais_parecida_numero": "009",
+   "mais_parecida": "MAIS DE UMA FONTE PAGADORA"
+  },
+  {
+   "id": "149",
+   "pergunta": "Como funciona a autorregularização de pendências identificadas pela Receita Federal?",
+   "sim": 0.862,
+   "mais_parecida_numero": "269",
+   "mais_parecida": "COMPENSAÇÃO DE ACRÉSCIMOS LEGAIS"
+  },
+  {
+   "id": "150",
+   "pergunta": "Quais são os procedimentos para regularizar uma declaração retida em malha fiscal?",
+   "sim": 0.868,
+   "mais_parecida_numero": "045",
+   "mais_parecida": "DECLARAÇÃO RETIFICADORA - ONDE APRESENTAR"
+  },
+  {
+   "id": "151",
+   "pergunta": "Como contestar uma cobrança de imposto considerada indevida?",
+   "sim": 0.858,
+   "mais_parecida_numero": "321",
+   "mais_parecida": "RESPONSABILIDADE PELO RECOLHIMENTO - IMPOSTO NÃO RETIDO"
+  },
+  {
+   "id": "152",
+   "pergunta": "Qual é a diferença entre impugnação administrativa e recurso administrativo tributário?",
+   "sim": 0.859,
+   "mais_parecida_numero": "322",
+   "mais_parecida": "RESPONSABILIDADE PELO RECOLHIMENTO - IMPOSTO NÃO RETIDO POR DECISÃO JUDICIAL"
+  },
+  {
+   "id": "153",
+   "pergunta": "Quais são os prazos aplicáveis à apresentação de manifestações administrativas tributárias?",
+   "sim": 0.867,
+   "mais_parecida_numero": "107",
+   "mais_parecida": "DECLARAÇÃO FINAL DE ESPÓLIO - PRAZO DE APRESENTAÇÃO/PAGAMENTO DO IMPOSTO"
+  },
+  {
+   "id": "154",
+   "pergunta": "Como funciona o pagamento do imposto devido por meio de quotas?",
+   "sim": 0.894,
+   "mais_parecida_numero": "064",
+   "mais_parecida": "PAGAMENTO DAS QUOTAS DO IRPF"
+  },
+  {
+   "id": "155",
+   "pergunta": "Como são calculados juros e encargos incidentes sobre valores de imposto não pagos no prazo?",
+   "sim": 0.869,
+   "mais_parecida_numero": "017",
+   "mais_parecida": "PAGAMENTOS E DOAÇÕES EFETUADOS"
+  }
+ ]
+}

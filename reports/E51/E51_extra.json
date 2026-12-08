@@ -1,0 +1,101 @@
+{
+ "exploratorio": true,
+ "contagens": {
+  "base_fechado|fechado": {
+   "n": 100,
+   "respondidas": 100,
+   "respondidas_so_lista_de_fontes": 0,
+   "com_repeticao": 21,
+   "recusa_junto_com_outro_texto": 0,
+   "referencia_comeca_sim_nao": 21,
+   "modelo_tambem_comeca_sim_nao": 19,
+   "mesma_palavra_inicial": 9,
+   "referencia_sim_entre_ambos": 11,
+   "modelo_sim_entre_ambos": 17
+  },
+  "base_rag|dentro": {
+   "n": 100,
+   "respondidas": 31,
+   "respondidas_so_lista_de_fontes": 26,
+   "com_repeticao": 2,
+   "recusa_junto_com_outro_texto": 5,
+   "referencia_comeca_sim_nao": 21,
+   "modelo_tambem_comeca_sim_nao": 0,
+   "mesma_palavra_inicial": 0,
+   "referencia_sim_entre_ambos": 0,
+   "modelo_sim_entre_ambos": 0
+  },
+  "base_rag|sem_art": {
+   "n": 100,
+   "respondidas": 27,
+   "respondidas_so_lista_de_fontes": 20,
+   "com_repeticao": 2,
+   "recusa_junto_com_outro_texto": 7,
+   "referencia_comeca_sim_nao": 21,
+   "modelo_tambem_comeca_sim_nao": 0,
+   "mesma_palavra_inicial": 0,
+   "referencia_sim_entre_ambos": 0,
+   "modelo_sim_entre_ambos": 0
+  },
+  "base_rag|sem_doc": {
+   "n": 100,
+   "respondidas": 18,
+   "respondidas_so_lista_de_fontes": 13,
+   "com_repeticao": 2,
+   "recusa_junto_com_outro_texto": 5,
+   "referencia_comeca_sim_nao": 21,
+   "modelo_tambem_comeca_sim_nao": 0,
+   "mesma_palavra_inicial": 0,
+   "referencia_sim_entre_ambos": 0,
+   "modelo_sim_entre_ambos": 0
+  },
+  "lora_fechado_s0|fechado": {
+   "n": 100,
+   "respondidas": 100,
+   "respondidas_so_lista_de_fontes": 0,
+   "com_repeticao": 21,
+   "recusa_junto_com_outro_texto": 0,
+   "referencia_comeca_sim_nao": 21,
+   "modelo_tambem_comeca_sim_nao": 20,
+   "mesma_palavra_inicial": 7,
+   "referencia_sim_entre_ambos": 12,
+   "modelo_sim_entre_ambos": 13
+  },
+  "lora_rag_s0|dentro": {
+   "n": 100,
+   "respondidas": 0,
+   "respondidas_so_lista_de_fontes": 0,
+   "com_repeticao": 0,
+   "recusa_junto_com_outro_texto": 0,
+   "referencia_comeca_sim_nao": 21,
+   "modelo_tambem_comeca_sim_nao": 0,
+   "mesma_palavra_inicial": 0,
+   "referencia_sim_entre_ambos": 0,
+   "modelo_sim_entre_ambos": 0
+  },
+  "lora_rag_s0|sem_art": {
+   "n": 100,
+   "respondidas": 0,
+   "respondidas_so_lista_de_fontes": 0,
+   "com_repeticao": 0,
+   "recusa_junto_com_outro_texto": 0,
+   "referencia_comeca_sim_nao": 21,
+   "modelo_tambem_comeca_sim_nao": 0,
+   "mesma_palavra_inicial": 0,
+   "referencia_sim_entre_ambos": 0,
+   "modelo_sim_entre_ambos": 0
+  },
+  "lora_rag_s0|sem_doc": {
+   "n": 100,
+   "respondidas": 0,
+   "respondidas_so_lista_de_fontes": 0,
+   "com_repeticao": 0,
+   "recusa_junto_com_outro_texto": 0,
+   "referencia_comeca_sim_nao": 21,
+   "modelo_tambem_comeca_sim_nao": 0,
+   "mesma_palavra_inicial": 0,
+   "referencia_sim_entre_ambos": 0,
+   "modelo_sim_entre_ambos": 0
+  }
+ }
+}

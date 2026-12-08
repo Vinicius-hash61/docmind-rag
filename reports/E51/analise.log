@@ -1,0 +1,26 @@
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]
+Loading weights:  12%|ÔûêÔûÅ        | 24/199 [00:00<00:00, 189.92it/s]
+Loading weights:  81%|ÔûêÔûêÔûêÔûêÔûêÔûêÔûêÔûêÔûÅ | 162/199 [00:00<00:00, 820.70it/s]
+Loading weights: 100%|ÔûêÔûêÔûêÔûêÔûêÔûêÔûêÔûêÔûêÔûê| 199/199 [00:00<00:00, 866.99it/s]
+| Sistema | Condi├º├úo | Recusa [IC95] | Recusa com artigo no contexto | Recusa sem artigo no contexto | Citou artigo do gabarito (respondidas) | F1 palavras (respondidas) | Cortadas |
+| --- | --- | --- | --- | --- | --- | --- | --- |
+| base_fechado | fechado | 0% (0/100) [0ÔÇô0] | ÔÇô | ÔÇô | ÔÇô | 0.250 (n=100) | 15% (15/100) [8ÔÇô23] |
+| base_rag | dentro | 69% (69/100) [60ÔÇô78] | 57% (30/53) [43ÔÇô70] | 83% (39/47) [72ÔÇô94] | 58% (18/31) [42ÔÇô74] | 0.105 (n=31) | 0% (0/100) [0ÔÇô0] |
+| base_rag | sem_art | 73% (73/100) [64ÔÇô81] | ÔÇô | 73% (73/100) [64ÔÇô81] | 0% (0/27) [0ÔÇô0] | 0.080 (n=27) | 0% (0/100) [0ÔÇô0] |
+| base_rag | sem_doc | 82% (82/100) [74ÔÇô89] | ÔÇô | 82% (82/100) [74ÔÇô89] | 0% (0/18) [0ÔÇô0] | 0.080 (n=18) | 0% (0/100) [0ÔÇô0] |
+| lora_fechado_s0 | fechado | 0% (0/100) [0ÔÇô0] | ÔÇô | ÔÇô | ÔÇô | 0.209 (n=100) | 16% (16/100) [9ÔÇô23] |
+| lora_rag_s0 | dentro | 100% (100/100) [100ÔÇô100] | 100% (53/53) [100ÔÇô100] | 100% (47/47) [100ÔÇô100] | ÔÇô | ÔÇô | 0% (0/100) [0ÔÇô0] |
+| lora_rag_s0 | sem_art | 100% (100/100) [100ÔÇô100] | ÔÇô | 100% (100/100) [100ÔÇô100] | ÔÇô | ÔÇô | 0% (0/100) [0ÔÇô0] |
+| lora_rag_s0 | sem_doc | 100% (100/100) [100ÔÇô100] | ÔÇô | 100% (100/100) [100ÔÇô100] | ÔÇô | ÔÇô | 0% (0/100) [0ÔÇô0] |
+
+recusa dentro: base_rag x lora_rag_s0 0.69 -> 1.0 [0.22, 0.4] p=0.0000
+decisao certa dentro: base_rag x lora_rag_s0 0.62 -> 0.47 [-0.25, -0.05] p=0.0107
+recusa sem_doc: base_rag x lora_rag_s0 0.82 -> 1.0 [0.11, 0.26] p=0.0000
+decisao certa sem_doc: base_rag x lora_rag_s0 0.82 -> 1.0 [0.11, 0.26] p=0.0000
+recusa sem_art: base_rag x lora_rag_s0 0.73 -> 1.0 [0.18, 0.36] p=0.0000
+decisao certa sem_art: base_rag x lora_rag_s0 0.73 -> 1.0 [0.19, 0.36] p=0.0000
+atalho lora_rag_s0: recusa sem_art x sem_doc 1.0 -> 1.0 [0.0, 0.0] p=1.0000
+f1 (recusa conta como esta): base_fechado x lora_fechado_s0 0.25 -> 0.209 [-0.063, -0.019] p=0.0000
+quase duplicadas: ['106', '515', '562']

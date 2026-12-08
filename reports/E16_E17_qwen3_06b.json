@@ -1,0 +1,25 @@
+{
+  "modelo": "qwen3:0.6b",
+  "n": 100,
+  "k": 5,
+  "rag": {
+    "n": 100,
+    "taxa_recusa": 0.52,
+    "gold_no_contexto_artigo": 0.53,
+    "gold_no_contexto_doc": 0.77,
+    "respondidas": 48,
+    "com_citacao_valida": 1.0,
+    "citou_gold_artigo": 0.542,
+    "citou_gold_doc": 0.708,
+    "similaridade_ref_embedding": 0.886,
+    "f1_palavras_ref": 0.205,
+    "recusa_quando_gold_no_contexto": 0.472,
+    "recusa_quando_gold_ausente": 0.574
+  },
+  "fora_do_corpus": {
+    "n": 100,
+    "taxa_recusa": 0.55,
+    "respondeu_com_citacao": 0.45,
+    "citou_doc_removido_ou_gold": 0.0
+  }
+}

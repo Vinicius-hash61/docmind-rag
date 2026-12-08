@@ -1,0 +1,84 @@
+A01|Quem está obrigado a apresentar a Declaração de Ajuste Anual do Imposto de Renda?
+A02|Quais critérios determinam a obrigatoriedade de entrega da declaração?
+A03|Quais rendimentos devem ser considerados na declaração anual?
+A04|Como devem ser declarados os rendimentos recebidos de pessoas físicas?
+A05|Como devem ser declarados os rendimentos recebidos de pessoas jurídicas?
+A06|Quais rendimentos são considerados isentos e não tributáveis?
+A07|Quais rendimentos estão sujeitos à tributação exclusiva ou definitiva?
+A08|Como declarar rendimentos recebidos acumuladamente?
+A09|Como devem ser declarados os rendimentos provenientes do exterior?
+A10|Como funciona a tributação dos rendimentos provenientes de aplicações financeiras?
+A11|Como declarar valores recebidos por meio de aluguel de imóveis?
+A12|Quais despesas podem ser utilizadas como deduções na declaração?
+A13|Quais são as regras para dedução de despesas médicas?
+A14|Quais são as regras para dedução de despesas com educação?
+A15|Como funciona a dedução de contribuições previdenciárias?
+A16|Quais são as condições para declarar dependentes?
+A17|Como declarar um dependente que também possui rendimentos próprios?
+A18|Como funciona a declaração de pensão alimentícia?
+A19|Como devem ser declarados bens e direitos adquiridos durante o ano-calendário?
+A20|Como declarar a venda de um imóvel?
+A21|Quais são as regras de tributação sobre ganho de capital?
+A22|Como declarar operações realizadas na bolsa de valores?
+A23|Como devem ser declarados investimentos no exterior?
+A24|Como funciona a declaração de saldos bancários e aplicações financeiras?
+A25|Quais são as consequências de omitir rendimentos na declaração?
+A26|Qual legislação fundamenta a obrigatoriedade de apresentação da declaração do IRPF?
+A27|Quais dispositivos legais regulamentam a dedução de despesas médicas?
+A28|Qual é a fundamentação legal para a isenção de determinados rendimentos?
+A29|Quais dispositivos legais regulamentam a tributação de ganhos de capital?
+101|Como deve ser declarada a transferência de um imóvel recebido por herança?
+102|Como declarar um imóvel adquirido em conjunto por duas pessoas?
+103|Como declarar valores recebidos em decorrência de uma ação judicial trabalhista?
+104|Como devem ser declarados valores recebidos em processos judiciais de natureza previdenciária?
+105|Qual é o tratamento tributário de indenizações recebidas por pessoas físicas?
+106|Como declarar valores recebidos a título de rescisão contratual?
+107|Como funciona a tributação de valores recebidos por meio de doações?
+108|Como declarar bens recebidos por doação com reserva de usufruto?
+109|Como declarar a aquisição de um veículo financiado?
+110|Como declarar a venda de um veículo por valor superior ao custo de aquisição?
+111|Qual é o tratamento tributário de um imóvel adquirido antes do casamento e vendido durante o casamento?
+112|Como declarar bens compartilhados entre cônjuges que apresentam declarações separadas?
+113|Como declarar despesas médicas pagas por um contribuinte em benefício de um dependente?
+114|Como funciona a dedução de despesas médicas reembolsadas parcialmente por um plano de saúde?
+115|Como declarar despesas com plano de saúde quando o pagamento é realizado por uma empresa?
+116|Como declarar rendimentos provenientes de atividades autônomas exercidas simultaneamente com um emprego formal?
+117|Como funciona o recolhimento mensal obrigatório do Carnê-Leão?
+118|Como declarar rendimentos recebidos de plataformas digitais?
+119|Qual é o tratamento tributário dos rendimentos obtidos por meio de locação de imóveis por temporada?
+120|Como declarar valores recebidos por meio de aposentadoria e pensão simultaneamente?
+121|Quais são as regras aplicáveis à declaração de pessoas físicas residentes no Brasil que possuem patrimônio no exterior?
+122|Como determinar a residência fiscal de uma pessoa que retorna ao Brasil depois de morar no exterior?
+123|Qual é o tratamento tributário dos rendimentos recebidos por brasileiros residentes no exterior?
+124|Como declarar valores mantidos em contas bancárias estrangeiras?
+125|Como funciona a tributação de aplicações financeiras mantidas em instituições financeiras no exterior?
+126|Quais são as regras aplicáveis à declaração de participações societárias em empresas estrangeiras?
+127|Como declarar lucros e dividendos recebidos de empresas estrangeiras?
+128|Como funciona a compensação de imposto pago no exterior com o imposto devido no Brasil?
+129|Quais são as regras de tributação aplicáveis a pessoas físicas que recebem rendimentos de diferentes fontes pagadoras?
+130|Como funciona a tributação de rendimentos provenientes de previdência privada?
+131|Qual é a diferença tributária entre os regimes progressivo e regressivo da previdência complementar?
+132|Como declarar valores recebidos de planos de previdência privada?
+133|Como funciona a tributação de seguros com cobertura por sobrevivência?
+134|Quais são as regras para declaração de criptoativos?
+135|Como declarar operações de compra, venda e permuta de criptomoedas?
+136|Como funciona a tributação de ganhos obtidos com a venda de ativos digitais?
+137|Como declarar rendimentos obtidos por meio de staking de criptoativos?
+138|Como declarar valores recebidos por meio de plataformas de investimentos coletivos?
+139|Qual é o tratamento tributário de rendimentos provenientes de fundos imobiliários?
+140|Como declarar rendimentos e ganhos de capital provenientes de fundos de investimento?
+141|Quais são as consequências da entrega da declaração do IRPF após o prazo estabelecido?
+142|Como funciona o cálculo da multa por atraso na entrega da declaração?
+143|Como corrigir informações incorretas após a transmissão da declaração?
+144|Quais são as diferenças entre declaração original e declaração retificadora?
+145|Em quais situações o contribuinte pode retificar uma declaração já processada?
+146|Como funciona o processamento da declaração pela Receita Federal?
+147|Quais são os principais motivos que levam uma declaração à malha fiscal?
+148|Como identificar inconsistências entre os rendimentos declarados e as informações das fontes pagadoras?
+149|Como funciona a autorregularização de pendências identificadas pela Receita Federal?
+150|Quais são os procedimentos para regularizar uma declaração retida em malha fiscal?
+151|Como contestar uma cobrança de imposto considerada indevida?
+152|Qual é a diferença entre impugnação administrativa e recurso administrativo tributário?
+153|Quais são os prazos aplicáveis à apresentação de manifestações administrativas tributárias?
+154|Como funciona o pagamento do imposto devido por meio de quotas?
+155|Como são calculados juros e encargos incidentes sobre valores de imposto não pagos no prazo?

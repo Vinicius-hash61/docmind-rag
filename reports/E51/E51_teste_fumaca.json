@@ -1,0 +1,32 @@
+{
+ "tipo": "rag",
+ "seed": 0,
+ "base": "Qwen/Qwen3-0.6B",
+ "epocas": 1,
+ "lr": 0.0002,
+ "r": 16,
+ "n_treino": 40,
+ "n_val": 4,
+ "passos": 5,
+ "segundos": 229,
+ "retomado_do_passo": 0,
+ "perda_val_por_epoca": [
+  {
+   "positivo": 1.9545,
+   "negativo": 0.0021
+  }
+ ],
+ "curva": [
+  {
+   "epoca": 1,
+   "passo": 5,
+   "de": 5,
+   "loss": 1.2037,
+   "s": 222
+  }
+ ],
+ "parametros_treinaveis": 10092544,
+ "vram_pico_gb": 4.56,
+ "vram_reservada_pico_gb": 5.31,
+ "gpu": "NVIDIA GeForce GTX 1660 SUPER"
+}

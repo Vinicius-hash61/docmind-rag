@@ -1,0 +1,31 @@
+{
+  "modelo": "qwen3:1.7b",
+  "n": 100,
+  "k": 5,
+  "rag": {
+    "n": 100,
+    "taxa_recusa": 0.51,
+    "gold_no_contexto_artigo": 0.53,
+    "gold_no_contexto_doc": 0.77,
+    "respondidas": 49,
+    "com_citacao_valida": 0.939,
+    "citou_gold_artigo": 0.388,
+    "citou_gold_doc": 0.49,
+    "similaridade_ref_embedding": 0.909,
+    "f1_palavras_ref": 0.297,
+    "recusa_quando_gold_no_contexto": 0.472,
+    "recusa_quando_gold_ausente": 0.553
+  },
+  "sem_rag": {
+    "n": 100,
+    "similaridade_ref_embedding": 0.895,
+    "f1_palavras_ref": 0.258,
+    "cita_artigo_ou_lei_na_resposta": 0.2
+  },
+  "fora_do_corpus": {
+    "n": 100,
+    "taxa_recusa": 0.52,
+    "respondeu_com_citacao": 0.47,
+    "citou_doc_removido_ou_gold": 0.0
+  }
+}

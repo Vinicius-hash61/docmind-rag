@@ -1,0 +1,358 @@
+{
+ "arquivos": {
+  "questions_QA_2024_v1.1.json": {
+   "bytes": 4406323,
+   "registros": 715,
+   "tipo": "lista de objetos"
+  },
+  "referred_legal_documents_QA_2024_v1.1.json": {
+   "bytes": 16181528,
+   "registros": 478,
+   "tipo": "lista de objetos"
+  }
+ },
+ "perguntas_campos": {
+  "question_number": {
+   "tipos": {
+    "str": 715
+   },
+   "vazios": 0
+  },
+  "question_summary": {
+   "tipos": {
+    "str": 715
+   },
+   "vazios": 0
+  },
+  "question_text": {
+   "tipos": {
+    "str": 715
+   },
+   "vazios": 0
+  },
+  "answer": {
+   "tipos": {
+    "list": 715
+   },
+   "vazios": 0
+  },
+  "answer_cleaned": {
+   "tipos": {
+    "list": 715
+   },
+   "vazios": 0
+  },
+  "references": {
+   "tipos": {
+    "list": 715
+   },
+   "vazios": 146
+  },
+  "linked_questions": {
+   "tipos": {
+    "list": 715
+   },
+   "vazios": 478
+  },
+  "formatted_references": {
+   "tipos": {
+    "list": 569,
+    "NoneType": 146
+   },
+   "vazios": 151
+  },
+  "embedded_references": {
+   "tipos": {
+    "list": 715
+   },
+   "vazios": 524
+  },
+  "formatted_embedded_references": {
+   "tipos": {
+    "list": 191,
+    "NoneType": 524
+   },
+   "vazios": 524
+  },
+  "all_formatted_references": {
+   "tipos": {
+    "dict": 715
+   },
+   "vazios": 117
+  }
+ },
+ "perguntas_campos_iguais_em_todos": true,
+ "perguntas_ids": {
+  "unicos": true,
+  "n_unicos": 715,
+  "primeiro": "001",
+  "ultimo": "715"
+ },
+ "perguntas_duplicadas": {
+  "texto_da_pergunta": 0,
+  "resposta": 0,
+  "resumo_repetido": 8
+ },
+ "perguntas_answer_igual_answer_cleaned": 102,
+ "tamanho_pergunta_palavras": {
+  "min": 3,
+  "p25": 13,
+  "mediana": 18,
+  "p75": 24,
+  "p95": 37,
+  "max": 74,
+  "media": 19.5
+ },
+ "tamanho_resposta_palavras": {
+  "min": 6,
+  "p25": 67,
+  "mediana": 113,
+  "p75": 209,
+  "p95": 569,
+  "max": 3552,
+  "media": 188.0
+ },
+ "respostas_mais_longas": [
+  [
+   "442",
+   3552
+  ],
+  [
+   "617",
+   3286
+  ],
+  [
+   "326",
+   2516
+  ],
+  [
+   "560",
+   1847
+  ],
+  [
+   "330",
+   1626
+  ]
+ ],
+ "respostas_mais_curtas": [
+  [
+   "387",
+   6
+  ],
+  [
+   "081",
+   10
+  ],
+  [
+   "441",
+   10
+  ],
+  [
+   "071",
+   11
+  ],
+  [
+   "381",
+   12
+  ]
+ ],
+ "respostas_em_lista": {
+  "1_item": 10,
+  "mais_de_1_item": 705,
+  "max_itens": 382
+ },
+ "respostas_com_marcas_html_ou_tabela": 0,
+ "linked_questions": {
+  "preenchidas": 237,
+  "maior_quantidade": 20,
+  "numero_com_mais": [
+   "129",
+   "560",
+   "148",
+   "653",
+   "266"
+  ],
+  "relacoes_total": 496,
+  "apontam_para_numero_inexistente": 1,
+  "auto_referencia": 0,
+  "pares_reciprocos": 49
+ },
+ "linked_mais_citadas": [
+  [
+   "559",
+   24
+  ],
+  [
+   "558",
+   14
+  ],
+  [
+   "129",
+   10
+  ],
+  [
+   "128",
+   9
+  ],
+  [
+   "115",
+   9
+  ]
+ ],
+ "referencias": {
+  "com_references": 569,
+  "sem_references": 146,
+  "com_formatted_references": 564,
+  "com_embedded_references": 191,
+  "formatted_embedded_None": 524,
+  "com_all_formatted_references": 598,
+  "max_references_por_pergunta": 17,
+  "formatted_x_all_formatted_titulos_diferentes": 305,
+  "chaves_de_formatted_references": [
+   "anexos",
+   "artigos",
+   "file",
+   "incisos",
+   "itens",
+   "parágrafos",
+   "título"
+  ]
+ },
+ "documentos": {
+  "campos": [
+   "filedata",
+   "filename"
+  ],
+  "filenames_unicos": true,
+  "textos_vazios": 0,
+  "textos_duplicados_exatos": 17,
+  "tamanho_palavras": {
+   "min": 27,
+   "p25": 268,
+   "mediana": 755,
+   "p75": 4312,
+   "p95": 21296,
+   "max": 203109,
+   "media": 5249.0
+  },
+  "mais_longos": [
+   [
+    "Decreto nº 9.580, de 22 de novembro de 2018.txt",
+    203109
+   ],
+   [
+    "Instrução Normativa RFB nº 1.997, de 21 de novembro de 2019.txt",
+    140542
+   ],
+   [
+    "Consolidação das Leis do Trabalho (CLT).txt",
+    103245
+   ],
+   [
+    "Lei nº 5.452.txt",
+    103245
+   ],
+   [
+    "Lei nº 13.105.txt",
+    94667
+   ]
+  ],
+  "mais_curtos": [
+   [
+    "Medida Provisória nº 252.txt",
+    27
+   ],
+   [
+    "Código Civil.txt",
+    62
+   ],
+   [
+    "Lei n° 10.406, de 10 de janeiro de 2002 - Código Civil.txt",
+    62
+   ],
+   [
+    "Lei nº 10.406.txt",
+    62
+   ],
+   [
+    "Decreto nº 3.000.txt",
+    90
+   ]
+  ],
+  "tipos_pelo_nome_do_arquivo": {
+   "Solução": 129,
+   "Lei": 123,
+   "Ato Declaratório": 52,
+   "Parecer": 47,
+   "Instrução Normativa": 41,
+   "outro": 35,
+   "Decreto": 32,
+   "Medida Provisória": 7,
+   "Resolução": 3,
+   "Súmula": 3,
+   "Código": 2,
+   "Portaria": 2,
+   "ADI": 1,
+   "Constituição": 1
+  }
+ },
+ "relacao_pergunta_documento": {
+  "relacoes_distintas": 1430,
+  "relacoes_com_documento_presente": 1430,
+  "relacoes_com_documento_ausente": 0,
+  "documentos_distintos_ausentes": 0,
+  "perguntas_com_alguma_relacao": 564,
+  "documentos_referenciados": 391,
+  "documentos_nunca_referenciados": 87,
+  "falhas": {
+   "sem_campo_file": 2
+  },
+  "documentos_com_mais_perguntas": [
+   [
+    "Decreto nº 9.580, de 22 de novembro de 2018.txt",
+    239
+   ],
+   [
+    "Instrução Normativa RFB nº 1.500.txt",
+    123
+   ],
+   [
+    "Lei nº 9.250, de 26 de dezembro de 1995.txt",
+    68
+   ],
+   [
+    "Instrução Normativa RFB nº 83.txt",
+    63
+   ],
+   [
+    "Instrução Normativa RFB nº 208.txt",
+    52
+   ],
+   [
+    "Lei nº 7.713.txt",
+    49
+   ],
+   [
+    "Instrução Normativa RFB nº 2.178.txt",
+    45
+   ],
+   [
+    "Instrução Normativa SRF nº 84, de 11 de outubro de 2001.txt",
+    44
+   ]
+  ],
+  "perguntas_com_conjunto_de_documentos_identico_a_outra": 277,
+  "perguntas_por_documento_mediana": 1,
+  "grupos_conexos_de_perguntas": {
+   "n_grupos": 42,
+   "maior_grupo": 521,
+   "grupos_de_1": 39
+  }
+ },
+ "qualidade": {
+  "respostas_com_caractere_de_substituicao_U+FFFD": 0,
+  "documentos_com_U+FFFD": 0,
+  "documentos_com_caracteres_privados_da_fonte_de_icones": 248,
+  "perguntas_sem_nenhuma_referencia_e_sem_documento": 146
+ }
+}

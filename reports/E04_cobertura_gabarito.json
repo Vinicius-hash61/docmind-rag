@@ -1,0 +1,11 @@
+{
+  "refs": 1926,
+  "refs_arquivo_ausente": 0,
+  "pares_doc_artigo": 2118,
+  "pares_presentes": 1912,
+  "ausente_doc_sem_artigos": 140,
+  "ausente_artigo_nao_detectado": 66,
+  "perguntas": 715,
+  "perguntas_com_ref": 598,
+  "pct_presentes": 90.3
+}

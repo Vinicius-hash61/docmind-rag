@@ -1,0 +1,6 @@
+{
+  "perguntas": 598,
+  "tempo_codificar_perguntas_s": 0.95,
+  "tempo_busca_numpy_s": 0.98,
+  "total_s": 1.93
+}

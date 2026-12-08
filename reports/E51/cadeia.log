@@ -1,0 +1,161 @@
+== 2026-11-29 03:46:45 inicio tentativa 1: treinar --tipo fechado --seed 0  | GPU 689 MiB
+{'epoca': 1, 'passo': 5, 'de': 120, 'loss': 2.5525, 's': 38}
+{'epoca': 1, 'passo': 10, 'de': 120, 'loss': 2.3314, 's': 77}
+{'epoca': 1, 'passo': 15, 'de': 120, 'loss': 2.355, 's': 111}
+{'epoca': 1, 'passo': 20, 'de': 120, 'loss': 2.2329, 's': 143}
+{'epoca': 1, 'passo': 25, 'de': 120, 'loss': 2.1371, 's': 178}
+{'epoca': 1, 'passo': 30, 'de': 120, 'loss': 2.0952, 's': 212}
+{'epoca': 1, 'passo': 35, 'de': 120, 'loss': 2.0361, 's': 249}
+{'epoca': 1, 'passo': 40, 'de': 120, 'loss': 2.0368, 's': 285}
+validacao epoca 1 {'fechado': 2.0824}
+{'epoca': 2, 'passo': 45, 'de': 120, 'loss': 1.9114, 's': 327}
+{'epoca': 2, 'passo': 50, 'de': 120, 'loss': 1.725, 's': 361}
+{'epoca': 2, 'passo': 55, 'de': 120, 'loss': 1.8756, 's': 396}
+{'epoca': 2, 'passo': 60, 'de': 120, 'loss': 1.7311, 's': 429}
+{'epoca': 2, 'passo': 65, 'de': 120, 'loss': 1.6786, 's': 462}
+{'epoca': 2, 'passo': 70, 'de': 120, 'loss': 1.7205, 's': 494}
+{'epoca': 2, 'passo': 75, 'de': 120, 'loss': 1.7812, 's': 527}
+{'epoca': 2, 'passo': 80, 'de': 120, 'loss': 1.8241, 's': 560}
+validacao epoca 2 {'fechado': 1.9695}
+{'epoca': 3, 'passo': 85, 'de': 120, 'loss': 1.6951, 's': 600}
+{'epoca': 3, 'passo': 90, 'de': 120, 'loss': 1.5523, 's': 632}
+{'epoca': 3, 'passo': 95, 'de': 120, 'loss': 1.5794, 's': 665}
+{'epoca': 3, 'passo': 100, 'de': 120, 'loss': 1.5492, 's': 697}
+{'epoca': 3, 'passo': 105, 'de': 120, 'loss': 1.4997, 's': 731}
+{'epoca': 3, 'passo': 110, 'de': 120, 'loss': 1.5618, 's': 763}
+{'epoca': 3, 'passo': 115, 'de': 120, 'loss': 1.4611, 's': 796}
+{'epoca': 3, 'passo': 120, 'de': 120, 'loss': 1.45, 's': 829}
+validacao epoca 3 {'fechado': 1.9523}
+{'tipo': 'fechado', 'seed': 0, 'base': 'Qwen/Qwen3-0.6B', 'epocas': 3, 'lr': 0.0002, 'r': 16, 'n_treino': 321, 'n_val': 30, 'passos': 120, 'segundos': 837, 'retomado_do_passo': 0, 'perda_val_por_epoca': [{'fechado': 2.0824}, {'fechado': 1.9695}, {'fechado': 1.9523}], 'parametros_treinaveis': 10092544, 'vram_pico_gb': 3.16, 'vram_reservada_pico_gb': 4.54, 'gpu': 'NVIDIA GeForce GTX 1660 SUPER'}
+== 2026-11-29 04:01:03 OK: treinar --tipo fechado --seed 0
+== 2026-11-29 04:01:03 inicio tentativa 1: treinar --tipo rag --seed 0  | GPU 664 MiB
+{'epoca': 1, 'passo': 5, 'de': 160, 'loss': 1.2327, 's': 174}
+{'epoca': 1, 'passo': 10, 'de': 160, 'loss': 0.8856, 's': 356}
+{'epoca': 1, 'passo': 15, 'de': 160, 'loss': 0.782, 's': 516}
+{'epoca': 1, 'passo': 20, 'de': 160, 'loss': 0.9463, 's': 687}
+{'epoca': 1, 'passo': 25, 'de': 160, 'loss': 0.7116, 's': 844}
+{'epoca': 1, 'passo': 30, 'de': 160, 'loss': 0.6233, 's': 1010}
+{'epoca': 1, 'passo': 35, 'de': 160, 'loss': 0.6817, 's': 1175}
+{'epoca': 1, 'passo': 40, 'de': 160, 'loss': 0.9624, 's': 1342}
+{'epoca': 1, 'passo': 45, 'de': 160, 'loss': 0.8357, 's': 1506}
+{'epoca': 1, 'passo': 50, 'de': 160, 'loss': 0.9961, 's': 1676}
+{'epoca': 1, 'passo': 55, 'de': 160, 'loss': 0.8798, 's': 1855}
+{'epoca': 1, 'passo': 60, 'de': 160, 'loss': 0.8066, 's': 2018}
+{'epoca': 1, 'passo': 65, 'de': 160, 'loss': 0.822, 's': 2187}
+{'epoca': 1, 'passo': 70, 'de': 160, 'loss': 0.9435, 's': 2358}
+{'epoca': 1, 'passo': 75, 'de': 160, 'loss': 0.9492, 's': 2537}
+{'epoca': 1, 'passo': 80, 'de': 160, 'loss': 0.6666, 's': 2707}
+validacao epoca 1 {'positivo': 1.643, 'negativo': 0.0046}
+{'epoca': 2, 'passo': 85, 'de': 160, 'loss': 0.6723, 's': 2962}
+{'epoca': 2, 'passo': 90, 'de': 160, 'loss': 0.5975, 's': 3129}
+{'epoca': 2, 'passo': 95, 'de': 160, 'loss': 0.6412, 's': 3299}
+{'epoca': 2, 'passo': 100, 'de': 160, 'loss': 0.743, 's': 3475}
+{'epoca': 2, 'passo': 105, 'de': 160, 'loss': 0.637, 's': 3643}
+{'epoca': 2, 'passo': 110, 'de': 160, 'loss': 0.7427, 's': 3817}
+{'epoca': 2, 'passo': 115, 'de': 160, 'loss': 0.6131, 's': 3972}
+{'epoca': 2, 'passo': 120, 'de': 160, 'loss': 0.7491, 's': 4150}
+{'epoca': 2, 'passo': 125, 'de': 160, 'loss': 0.661, 's': 4320}
+{'epoca': 2, 'passo': 130, 'de': 160, 'loss': 0.6644, 's': 4491}
+{'epoca': 2, 'passo': 135, 'de': 160, 'loss': 0.6416, 's': 4654}
+{'epoca': 2, 'passo': 140, 'de': 160, 'loss': 0.581, 's': 4815}
+{'epoca': 2, 'passo': 145, 'de': 160, 'loss': 0.5936, 's': 4981}
+{'epoca': 2, 'passo': 150, 'de': 160, 'loss': 0.6193, 's': 5153}
+{'epoca': 2, 'passo': 155, 'de': 160, 'loss': 0.7918, 's': 5324}
+{'epoca': 2, 'passo': 160, 'de': 160, 'loss': 0.6907, 's': 5498}
+validacao epoca 2 {'positivo': 1.5967, 'negativo': 0.0088}
+{'tipo': 'rag', 'seed': 0, 'base': 'Qwen/Qwen3-0.6B', 'epocas': 2, 'lr': 0.0002, 'r': 16, 'n_treino': 642, 'n_val': 60, 'passos': 160, 'segundos': 5596, 'retomado_do_passo': 0, 'perda_val_por_epoca': [{'positivo': 1.643, 'negativo': 0.0046}, {'positivo': 1.5967, 'negativo': 0.0088}], 'parametros_treinaveis': 10092544, 'vram_pico_gb': 4.56, 'vram_reservada_pico_gb': 5.25, 'gpu': 'NVIDIA GeForce GTX 1660 SUPER'}
+== 2026-11-29 05:34:39 OK: treinar --tipo rag --seed 0
+== 2026-11-29 05:34:39 inicio tentativa 1: gerar --sistema base_rag --seed 0  | GPU 677 MiB
+base_rag: 10 novas em 75s
+base_rag: 20 novas em 170s
+base_rag: 30 novas em 221s
+base_rag: 40 novas em 287s
+base_rag: 50 novas em 314s
+base_rag: 60 novas em 342s
+base_rag: 70 novas em 387s
+base_rag: 80 novas em 421s
+base_rag: 90 novas em 454s
+base_rag: 100 novas em 515s
+base_rag: 110 novas em 580s
+base_rag: 120 novas em 676s
+base_rag: 130 novas em 739s
+base_rag: 140 novas em 787s
+base_rag: 150 novas em 863s
+base_rag: 160 novas em 903s
+base_rag: 170 novas em 939s
+base_rag: 180 novas em 1037s
+base_rag: 190 novas em 1071s
+base_rag: 200 novas em 1099s
+base_rag: 210 novas em 1174s
+base_rag: 220 novas em 1209s
+base_rag: 230 novas em 1238s
+base_rag: 240 novas em 1284s
+base_rag: 250 novas em 1317s
+base_rag: 260 novas em 1376s
+base_rag: 270 novas em 1404s
+base_rag: 280 novas em 1441s
+base_rag: 290 novas em 1497s
+base_rag: 300 novas em 1619s
+base_rag ok: 300 respostas novas em 1619s
+== 2026-11-29 06:02:04 OK: gerar --sistema base_rag --seed 0
+== 2026-11-29 06:02:04 inicio tentativa 1: gerar --sistema lora_rag --seed 0  | GPU 678 MiB
+lora_rag_s0: 10 novas em 39s
+lora_rag_s0: 20 novas em 70s
+lora_rag_s0: 30 novas em 100s
+lora_rag_s0: 40 novas em 127s
+lora_rag_s0: 50 novas em 154s
+lora_rag_s0: 60 novas em 181s
+lora_rag_s0: 70 novas em 210s
+lora_rag_s0: 80 novas em 240s
+lora_rag_s0: 90 novas em 270s
+lora_rag_s0: 100 novas em 298s
+lora_rag_s0: 110 novas em 328s
+lora_rag_s0: 120 novas em 358s
+lora_rag_s0: 130 novas em 388s
+lora_rag_s0: 140 novas em 416s
+lora_rag_s0: 150 novas em 446s
+lora_rag_s0: 160 novas em 475s
+lora_rag_s0: 170 novas em 504s
+lora_rag_s0: 180 novas em 533s
+lora_rag_s0: 190 novas em 563s
+lora_rag_s0: 200 novas em 592s
+lora_rag_s0: 210 novas em 622s
+lora_rag_s0: 220 novas em 650s
+lora_rag_s0: 230 novas em 680s
+lora_rag_s0: 240 novas em 709s
+lora_rag_s0: 250 novas em 738s
+lora_rag_s0: 260 novas em 768s
+lora_rag_s0: 270 novas em 796s
+lora_rag_s0: 280 novas em 825s
+lora_rag_s0: 290 novas em 854s
+lora_rag_s0: 300 novas em 882s
+lora_rag_s0 ok: 300 respostas novas em 882s
+== 2026-11-29 06:17:14 OK: gerar --sistema lora_rag --seed 0
+== 2026-11-29 06:17:14 inicio tentativa 1: gerar --sistema base_fechado --seed 0  | GPU 679 MiB
+base_fechado: 10 novas em 180s
+base_fechado: 20 novas em 330s
+base_fechado: 30 novas em 468s
+base_fechado: 40 novas em 629s
+base_fechado: 50 novas em 776s
+base_fechado: 60 novas em 959s
+base_fechado: 70 novas em 1162s
+base_fechado: 80 novas em 1381s
+base_fechado: 90 novas em 1530s
+base_fechado: 100 novas em 1692s
+base_fechado ok: 100 respostas novas em 1692s
+== 2026-11-29 06:45:50 OK: gerar --sistema base_fechado --seed 0
+== 2026-11-29 06:45:50 inicio tentativa 1: gerar --sistema lora_fechado --seed 0  | GPU 678 MiB
+lora_fechado_s0: 10 novas em 146s
+lora_fechado_s0: 20 novas em 193s
+lora_fechado_s0: 30 novas em 284s
+lora_fechado_s0: 40 novas em 396s
+lora_fechado_s0: 50 novas em 528s
+lora_fechado_s0: 60 novas em 617s
+lora_fechado_s0: 70 novas em 727s
+lora_fechado_s0: 80 novas em 810s
+lora_fechado_s0: 90 novas em 916s
+lora_fechado_s0: 100 novas em 1047s
+lora_fechado_s0 ok: 100 respostas novas em 1047s
+== 2026-11-29 07:03:57 OK: gerar --sistema lora_fechado --seed 0
+CADEIA_PRINCIPAL_FIM 2026-11-29 07:03:57
+CADEIA_FIM 2026-11-29 07:03:57

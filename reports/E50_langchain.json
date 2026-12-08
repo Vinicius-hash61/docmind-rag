@@ -1,0 +1,105 @@
+{
+  "langchain_versions": {
+    "langchain-core": "1.8.1",
+    "langchain-community": "0.4.2",
+    "langchain-classic": "1.0.8",
+    "langchain-text-splitters": "1.1.3",
+    "rank-bm25": "0.2.2"
+  },
+  "configs": {
+    "LC-A_denso_tutorial": {
+      "tempo_consultas_s": 306.4,
+      "documento": {
+        "n_perguntas": 598,
+        "hit@1": 0.376,
+        "hit@5": 0.627,
+        "hit@10": 0.773,
+        "hit@20": 0.851,
+        "hit@50": 0.911,
+        "MRR@10": 0.492
+      },
+      "artigo": {
+        "n_perguntas": 533,
+        "hit@1": 0.073,
+        "hit@5": 0.203,
+        "hit@10": 0.255,
+        "hit@20": 0.355,
+        "hit@50": 0.473,
+        "MRR@10": 0.124
+      }
+    },
+    "LC-B1_denso_prefixos": {
+      "tempo_consultas_s": 367.5,
+      "documento": {
+        "n_perguntas": 598,
+        "hit@1": 0.395,
+        "hit@5": 0.726,
+        "hit@10": 0.821,
+        "hit@20": 0.886,
+        "hit@50": 0.931,
+        "MRR@10": 0.537
+      },
+      "artigo": {
+        "n_perguntas": 533,
+        "hit@1": 0.188,
+        "hit@5": 0.467,
+        "hit@10": 0.583,
+        "hit@20": 0.685,
+        "hit@50": 0.767,
+        "MRR@10": 0.31
+      }
+    },
+    "LC-B2_bm25_padrao": {
+      "tempo_consultas_s": 108.3,
+      "documento": {
+        "n_perguntas": 598,
+        "hit@1": 0.378,
+        "hit@5": 0.684,
+        "hit@10": 0.794,
+        "hit@20": 0.86,
+        "hit@50": 0.905,
+        "MRR@10": 0.514
+      },
+      "artigo": {
+        "n_perguntas": 533,
+        "hit@1": 0.163,
+        "hit@5": 0.37,
+        "hit@10": 0.486,
+        "hit@20": 0.572,
+        "hit@50": 0.662,
+        "MRR@10": 0.26
+      }
+    },
+    "LC-B3_ensemble": {
+      "tempo_consultas_s": 436.0,
+      "documento": {
+        "n_perguntas": 598,
+        "hit@1": 0.274,
+        "hit@5": 0.687,
+        "hit@10": 0.794,
+        "hit@20": 0.885,
+        "hit@50": 0.941,
+        "MRR@10": 0.443
+      },
+      "artigo": {
+        "n_perguntas": 533,
+        "hit@1": 0.137,
+        "hit@5": 0.458,
+        "hit@10": 0.546,
+        "hit@20": 0.659,
+        "hit@50": 0.769,
+        "MRR@10": 0.261
+      }
+    }
+  },
+  "LC-A_info": {
+    "chunks": 19485,
+    "tempo_split_s": 4.4,
+    "tempo_indexacao_s": 188.3
+  },
+  "LC-B_info": {
+    "chunks": 20216,
+    "tempo_indexacao_densa_s": 167.9,
+    "tempo_indexacao_bm25_s": 2.5
+  }
+}

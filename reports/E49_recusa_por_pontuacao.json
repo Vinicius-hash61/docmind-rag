@@ -1,0 +1,1549 @@
+{
+ "n": 100,
+ "auc_dentro_vs_fora": 0.574,
+ "auc_ic95_bootstrap": [
+  0.495,
+  0.653
+ ],
+ "top1_dentro": {
+  "mediana": 0.8933,
+  "min": 0.8619,
+  "max": 0.9319
+ },
+ "top1_fora": {
+  "mediana": 0.8893,
+  "min": 0.857,
+  "max": 0.9155
+ },
+ "dentro_top1_quando_gold_no_top5": 0.896,
+ "dentro_top1_quando_gold_fora_do_top5": 0.891,
+ "n_gold_no_top5_dentro": 44,
+ "melhor_limiar_youden": {
+  "limiar": 0.89,
+  "recusa_fora_correta": 0.54,
+  "recusa_dentro_indevida": 0.41
+ },
+ "curva": [
+  {
+   "limiar": 0.856,
+   "recusa_fora_correta": 0.0,
+   "recusa_dentro_indevida": 0.0
+  },
+  {
+   "limiar": 0.8567,
+   "recusa_fora_correta": 0.0,
+   "recusa_dentro_indevida": 0.0
+  },
+  {
+   "limiar": 0.8573,
+   "recusa_fora_correta": 0.01,
+   "recusa_dentro_indevida": 0.0
+  },
+  {
+   "limiar": 0.8579,
+   "recusa_fora_correta": 0.01,
+   "recusa_dentro_indevida": 0.0
+  },
+  {
+   "limiar": 0.8586,
+   "recusa_fora_correta": 0.01,
+   "recusa_dentro_indevida": 0.0
+  },
+  {
+   "limiar": 0.8592,
+   "recusa_fora_correta": 0.01,
+   "recusa_dentro_indevida": 0.0
+  },
+  {
+   "limiar": 0.8599,
+   "recusa_fora_correta": 0.01,
+   "recusa_dentro_indevida": 0.0
+  },
+  {
+   "limiar": 0.8605,
+   "recusa_fora_correta": 0.01,
+   "recusa_dentro_indevida": 0.0
+  },
+  {
+   "limiar": 0.8612,
+   "recusa_fora_correta": 0.01,
+   "recusa_dentro_indevida": 0.0
+  },
+  {
+   "limiar": 0.8618,
+   "recusa_fora_correta": 0.01,
+   "recusa_dentro_indevida": 0.0
+  },
+  {
+   "limiar": 0.8624,
+   "recusa_fora_correta": 0.02,
+   "recusa_dentro_indevida": 0.01
+  },
+  {
+   "limiar": 0.8631,
+   "recusa_fora_correta": 0.02,
+   "recusa_dentro_indevida": 0.01
+  },
+  {
+   "limiar": 0.8637,
+   "recusa_fora_correta": 0.03,
+   "recusa_dentro_indevida": 0.01
+  },
+  {
+   "limiar": 0.8644,
+   "recusa_fora_correta": 0.03,
+   "recusa_dentro_indevida": 0.01
+  },
+  {
+   "limiar": 0.865,
+   "recusa_fora_correta": 0.03,
+   "recusa_dentro_indevida": 0.01
+  },
+  {
+   "limiar": 0.8656,
+   "recusa_fora_correta": 0.03,
+   "recusa_dentro_indevida": 0.02
+  },
+  {
+   "limiar": 0.8663,
+   "recusa_fora_correta": 0.04,
+   "recusa_dentro_indevida": 0.02
+  },
+  {
+   "limiar": 0.8669,
+   "recusa_fora_correta": 0.04,
+   "recusa_dentro_indevida": 0.02
+  },
+  {
+   "limiar": 0.8676,
+   "recusa_fora_correta": 0.04,
+   "recusa_dentro_indevida": 0.02
+  },
+  {
+   "limiar": 0.8682,
+   "recusa_fora_correta": 0.05,
+   "recusa_dentro_indevida": 0.02
+  },
+  {
+   "limiar": 0.8688,
+   "recusa_fora_correta": 0.05,
+   "recusa_dentro_indevida": 0.02
+  },
+  {
+   "limiar": 0.8695,
+   "recusa_fora_correta": 0.06,
+   "recusa_dentro_indevida": 0.02
+  },
+  {
+   "limiar": 0.8701,
+   "recusa_fora_correta": 0.06,
+   "recusa_dentro_indevida": 0.02
+  },
+  {
+   "limiar": 0.8708,
+   "recusa_fora_correta": 0.06,
+   "recusa_dentro_indevida": 0.02
+  },
+  {
+   "limiar": 0.8714,
+   "recusa_fora_correta": 0.06,
+   "recusa_dentro_indevida": 0.02
+  },
+  {
+   "limiar": 0.8721,
+   "recusa_fora_correta": 0.06,
+   "recusa_dentro_indevida": 0.02
+  },
+  {
+   "limiar": 0.8727,
+   "recusa_fora_correta": 0.06,
+   "recusa_dentro_indevida": 0.02
+  },
+  {
+   "limiar": 0.8733,
+   "recusa_fora_correta": 0.06,
+   "recusa_dentro_indevida": 0.02
+  },
+  {
+   "limiar": 0.874,
+   "recusa_fora_correta": 0.07,
+   "recusa_dentro_indevida": 0.04
+  },
+  {
+   "limiar": 0.8746,
+   "recusa_fora_correta": 0.08,
+   "recusa_dentro_indevida": 0.05
+  },
+  {
+   "limiar": 0.8753,
+   "recusa_fora_correta": 0.09,
+   "recusa_dentro_indevida": 0.06
+  },
+  {
+   "limiar": 0.8759,
+   "recusa_fora_correta": 0.09,
+   "recusa_dentro_indevida": 0.06
+  },
+  {
+   "limiar": 0.8765,
+   "recusa_fora_correta": 0.09,
+   "recusa_dentro_indevida": 0.06
+  },
+  {
+   "limiar": 0.8772,
+   "recusa_fora_correta": 0.13,
+   "recusa_dentro_indevida": 0.07
+  },
+  {
+   "limiar": 0.8778,
+   "recusa_fora_correta": 0.14,
+   "recusa_dentro_indevida": 0.08
+  },
+  {
+   "limiar": 0.8785,
+   "recusa_fora_correta": 0.16,
+   "recusa_dentro_indevida": 0.1
+  },
+  {
+   "limiar": 0.8791,
+   "recusa_fora_correta": 0.16,
+   "recusa_dentro_indevida": 0.1
+  },
+  {
+   "limiar": 0.8797,
+   "recusa_fora_correta": 0.16,
+   "recusa_dentro_indevida": 0.11
+  },
+  {
+   "limiar": 0.8804,
+   "recusa_fora_correta": 0.18,
+   "recusa_dentro_indevida": 0.13
+  },
+  {
+   "limiar": 0.881,
+   "recusa_fora_correta": 0.2,
+   "recusa_dentro_indevida": 0.14
+  },
+  {
+   "limiar": 0.8817,
+   "recusa_fora_correta": 0.23,
+   "recusa_dentro_indevida": 0.16
+  },
+  {
+   "limiar": 0.8823,
+   "recusa_fora_correta": 0.25,
+   "recusa_dentro_indevida": 0.17
+  },
+  {
+   "limiar": 0.8829,
+   "recusa_fora_correta": 0.26,
+   "recusa_dentro_indevida": 0.18
+  },
+  {
+   "limiar": 0.8836,
+   "recusa_fora_correta": 0.31,
+   "recusa_dentro_indevida": 0.21
+  },
+  {
+   "limiar": 0.8842,
+   "recusa_fora_correta": 0.32,
+   "recusa_dentro_indevida": 0.22
+  },
+  {
+   "limiar": 0.8849,
+   "recusa_fora_correta": 0.33,
+   "recusa_dentro_indevida": 0.23
+  },
+  {
+   "limiar": 0.8855,
+   "recusa_fora_correta": 0.37,
+   "recusa_dentro_indevida": 0.26
+  },
+  {
+   "limiar": 0.8862,
+   "recusa_fora_correta": 0.39,
+   "recusa_dentro_indevida": 0.29
+  },
+  {
+   "limiar": 0.8868,
+   "recusa_fora_correta": 0.41,
+   "recusa_dentro_indevida": 0.31
+  },
+  {
+   "limiar": 0.8874,
+   "recusa_fora_correta": 0.44,
+   "recusa_dentro_indevida": 0.33
+  },
+  {
+   "limiar": 0.8881,
+   "recusa_fora_correta": 0.47,
+   "recusa_dentro_indevida": 0.36
+  },
+  {
+   "limiar": 0.8887,
+   "recusa_fora_correta": 0.49,
+   "recusa_dentro_indevida": 0.36
+  },
+  {
+   "limiar": 0.8894,
+   "recusa_fora_correta": 0.5,
+   "recusa_dentro_indevida": 0.37
+  },
+  {
+   "limiar": 0.89,
+   "recusa_fora_correta": 0.54,
+   "recusa_dentro_indevida": 0.41
+  },
+  {
+   "limiar": 0.8906,
+   "recusa_fora_correta": 0.54,
+   "recusa_dentro_indevida": 0.42
+  },
+  {
+   "limiar": 0.8913,
+   "recusa_fora_correta": 0.56,
+   "recusa_dentro_indevida": 0.47
+  },
+  {
+   "limiar": 0.8919,
+   "recusa_fora_correta": 0.57,
+   "recusa_dentro_indevida": 0.47
+  },
+  {
+   "limiar": 0.8926,
+   "recusa_fora_correta": 0.57,
+   "recusa_dentro_indevida": 0.47
+  },
+  {
+   "limiar": 0.8932,
+   "recusa_fora_correta": 0.59,
+   "recusa_dentro_indevida": 0.5
+  },
+  {
+   "limiar": 0.8938,
+   "recusa_fora_correta": 0.62,
+   "recusa_dentro_indevida": 0.53
+  },
+  {
+   "limiar": 0.8945,
+   "recusa_fora_correta": 0.66,
+   "recusa_dentro_indevida": 0.58
+  },
+  {
+   "limiar": 0.8951,
+   "recusa_fora_correta": 0.67,
+   "recusa_dentro_indevida": 0.59
+  },
+  {
+   "limiar": 0.8958,
+   "recusa_fora_correta": 0.67,
+   "recusa_dentro_indevida": 0.6
+  },
+  {
+   "limiar": 0.8964,
+   "recusa_fora_correta": 0.7,
+   "recusa_dentro_indevida": 0.62
+  },
+  {
+   "limiar": 0.897,
+   "recusa_fora_correta": 0.7,
+   "recusa_dentro_indevida": 0.62
+  },
+  {
+   "limiar": 0.8977,
+   "recusa_fora_correta": 0.73,
+   "recusa_dentro_indevida": 0.65
+  },
+  {
+   "limiar": 0.8983,
+   "recusa_fora_correta": 0.73,
+   "recusa_dentro_indevida": 0.67
+  },
+  {
+   "limiar": 0.899,
+   "recusa_fora_correta": 0.76,
+   "recusa_dentro_indevida": 0.7
+  },
+  {
+   "limiar": 0.8996,
+   "recusa_fora_correta": 0.78,
+   "recusa_dentro_indevida": 0.71
+  },
+  {
+   "limiar": 0.9003,
+   "recusa_fora_correta": 0.81,
+   "recusa_dentro_indevida": 0.75
+  },
+  {
+   "limiar": 0.9009,
+   "recusa_fora_correta": 0.83,
+   "recusa_dentro_indevida": 0.77
+  },
+  {
+   "limiar": 0.9015,
+   "recusa_fora_correta": 0.83,
+   "recusa_dentro_indevida": 0.77
+  },
+  {
+   "limiar": 0.9022,
+   "recusa_fora_correta": 0.83,
+   "recusa_dentro_indevida": 0.77
+  },
+  {
+   "limiar": 0.9028,
+   "recusa_fora_correta": 0.84,
+   "recusa_dentro_indevida": 0.79
+  },
+  {
+   "limiar": 0.9035,
+   "recusa_fora_correta": 0.85,
+   "recusa_dentro_indevida": 0.8
+  },
+  {
+   "limiar": 0.9041,
+   "recusa_fora_correta": 0.86,
+   "recusa_dentro_indevida": 0.81
+  },
+  {
+   "limiar": 0.9047,
+   "recusa_fora_correta": 0.88,
+   "recusa_dentro_indevida": 0.81
+  },
+  {
+   "limiar": 0.9054,
+   "recusa_fora_correta": 0.9,
+   "recusa_dentro_indevida": 0.83
+  },
+  {
+   "limiar": 0.906,
+   "recusa_fora_correta": 0.9,
+   "recusa_dentro_indevida": 0.83
+  },
+  {
+   "limiar": 0.9067,
+   "recusa_fora_correta": 0.92,
+   "recusa_dentro_indevida": 0.85
+  },
+  {
+   "limiar": 0.9073,
+   "recusa_fora_correta": 0.93,
+   "recusa_dentro_indevida": 0.86
+  },
+  {
+   "limiar": 0.9079,
+   "recusa_fora_correta": 0.93,
+   "recusa_dentro_indevida": 0.86
+  },
+  {
+   "limiar": 0.9086,
+   "recusa_fora_correta": 0.94,
+   "recusa_dentro_indevida": 0.88
+  },
+  {
+   "limiar": 0.9092,
+   "recusa_fora_correta": 0.94,
+   "recusa_dentro_indevida": 0.88
+  },
+  {
+   "limiar": 0.9099,
+   "recusa_fora_correta": 0.94,
+   "recusa_dentro_indevida": 0.89
+  },
+  {
+   "limiar": 0.9105,
+   "recusa_fora_correta": 0.95,
+   "recusa_dentro_indevida": 0.9
+  },
+  {
+   "limiar": 0.9112,
+   "recusa_fora_correta": 0.95,
+   "recusa_dentro_indevida": 0.9
+  },
+  {
+   "limiar": 0.9118,
+   "recusa_fora_correta": 0.97,
+   "recusa_dentro_indevida": 0.92
+  },
+  {
+   "limiar": 0.9124,
+   "recusa_fora_correta": 0.97,
+   "recusa_dentro_indevida": 0.92
+  },
+  {
+   "limiar": 0.9131,
+   "recusa_fora_correta": 0.97,
+   "recusa_dentro_indevida": 0.92
+  },
+  {
+   "limiar": 0.9137,
+   "recusa_fora_correta": 0.98,
+   "recusa_dentro_indevida": 0.93
+  },
+  {
+   "limiar": 0.9144,
+   "recusa_fora_correta": 0.99,
+   "recusa_dentro_indevida": 0.94
+  },
+  {
+   "limiar": 0.915,
+   "recusa_fora_correta": 0.99,
+   "recusa_dentro_indevida": 0.94
+  },
+  {
+   "limiar": 0.9156,
+   "recusa_fora_correta": 1.0,
+   "recusa_dentro_indevida": 0.95
+  },
+  {
+   "limiar": 0.9163,
+   "recusa_fora_correta": 1.0,
+   "recusa_dentro_indevida": 0.95
+  },
+  {
+   "limiar": 0.9169,
+   "recusa_fora_correta": 1.0,
+   "recusa_dentro_indevida": 0.96
+  },
+  {
+   "limiar": 0.9176,
+   "recusa_fora_correta": 1.0,
+   "recusa_dentro_indevida": 0.96
+  },
+  {
+   "limiar": 0.9182,
+   "recusa_fora_correta": 1.0,
+   "recusa_dentro_indevida": 0.96
+  },
+  {
+   "limiar": 0.9188,
+   "recusa_fora_correta": 1.0,
+   "recusa_dentro_indevida": 0.96
+  },
+  {
+   "limiar": 0.9195,
+   "recusa_fora_correta": 1.0,
+   "recusa_dentro_indevida": 0.97
+  },
+  {
+   "limiar": 0.9201,
+   "recusa_fora_correta": 1.0,
+   "recusa_dentro_indevida": 0.97
+  },
+  {
+   "limiar": 0.9208,
+   "recusa_fora_correta": 1.0,
+   "recusa_dentro_indevida": 0.98
+  },
+  {
+   "limiar": 0.9214,
+   "recusa_fora_correta": 1.0,
+   "recusa_dentro_indevida": 0.98
+  },
+  {
+   "limiar": 0.922,
+   "recusa_fora_correta": 1.0,
+   "recusa_dentro_indevida": 0.98
+  },
+  {
+   "limiar": 0.9227,
+   "recusa_fora_correta": 1.0,
+   "recusa_dentro_indevida": 0.98
+  },
+  {
+   "limiar": 0.9233,
+   "recusa_fora_correta": 1.0,
+   "recusa_dentro_indevida": 0.98
+  },
+  {
+   "limiar": 0.924,
+   "recusa_fora_correta": 1.0,
+   "recusa_dentro_indevida": 0.99
+  },
+  {
+   "limiar": 0.9246,
+   "recusa_fora_correta": 1.0,
+   "recusa_dentro_indevida": 0.99
+  },
+  {
+   "limiar": 0.9253,
+   "recusa_fora_correta": 1.0,
+   "recusa_dentro_indevida": 0.99
+  },
+  {
+   "limiar": 0.9259,
+   "recusa_fora_correta": 1.0,
+   "recusa_dentro_indevida": 0.99
+  },
+  {
+   "limiar": 0.9265,
+   "recusa_fora_correta": 1.0,
+   "recusa_dentro_indevida": 0.99
+  },
+  {
+   "limiar": 0.9272,
+   "recusa_fora_correta": 1.0,
+   "recusa_dentro_indevida": 0.99
+  },
+  {
+   "limiar": 0.9278,
+   "recusa_fora_correta": 1.0,
+   "recusa_dentro_indevida": 0.99
+  },
+  {
+   "limiar": 0.9285,
+   "recusa_fora_correta": 1.0,
+   "recusa_dentro_indevida": 0.99
+  },
+  {
+   "limiar": 0.9291,
+   "recusa_fora_correta": 1.0,
+   "recusa_dentro_indevida": 0.99
+  },
+  {
+   "limiar": 0.9297,
+   "recusa_fora_correta": 1.0,
+   "recusa_dentro_indevida": 0.99
+  },
+  {
+   "limiar": 0.9304,
+   "recusa_fora_correta": 1.0,
+   "recusa_dentro_indevida": 0.99
+  },
+  {
+   "limiar": 0.931,
+   "recusa_fora_correta": 1.0,
+   "recusa_dentro_indevida": 0.99
+  },
+  {
+   "limiar": 0.9317,
+   "recusa_fora_correta": 1.0,
+   "recusa_dentro_indevida": 0.99
+  },
+  {
+   "limiar": 0.9323,
+   "recusa_fora_correta": 1.0,
+   "recusa_dentro_indevida": 1.0
+  },
+  {
+   "limiar": 0.9329,
+   "recusa_fora_correta": 1.0,
+   "recusa_dentro_indevida": 1.0
+  }
+ ],
+ "linhas": [
+  {
+   "numero": "539",
+   "dentro_top1": 0.89333176612854,
+   "dentro_margem": 0.0034166574478149414,
+   "fora_top1": 0.89333176612854,
+   "fora_margem": 0.0034166574478149414,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Instrução Normativa SRF nº 84, de 11 de outubro de 2001.txt"
+  },
+  {
+   "numero": "584",
+   "dentro_top1": 0.8745318651199341,
+   "dentro_margem": 0.010641217231750488,
+   "fora_top1": 0.8745318651199341,
+   "fora_margem": 0.010641217231750488,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Decreto nº 9.580, de 22 de novembro de 2018.txt"
+  },
+  {
+   "numero": "057",
+   "dentro_top1": 0.8851457834243774,
+   "dentro_margem": 0.0028298497200012207,
+   "fora_top1": 0.8851457834243774,
+   "fora_margem": 0.0033792853355407715,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Lei nº 8.134.txt"
+  },
+  {
+   "numero": "335",
+   "dentro_top1": 0.890282154083252,
+   "dentro_margem": 0.0016615986824035645,
+   "fora_top1": 0.8886205554008484,
+   "fora_margem": 0.007090270519256592,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Lei nº 1.493.txt"
+  },
+  {
+   "numero": "706",
+   "dentro_top1": 0.9000709056854248,
+   "dentro_margem": 0.002511739730834961,
+   "fora_top1": 0.9000709056854248,
+   "fora_margem": 0.002511739730834961,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Lei nº 8.383.txt"
+  },
+  {
+   "numero": "676",
+   "dentro_top1": 0.8926776647567749,
+   "dentro_margem": 0.012015104293823242,
+   "fora_top1": 0.8806625604629517,
+   "fora_margem": 0.0,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Lei nº 8.891.txt"
+  },
+  {
+   "numero": "562",
+   "dentro_top1": 0.911389172077179,
+   "dentro_margem": 0.0,
+   "fora_top1": 0.911389172077179,
+   "fora_margem": 0.0019537806510925293,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Instrução Normativa RFB nº 599.txt"
+  },
+  {
+   "numero": "409",
+   "dentro_top1": 0.9028655290603638,
+   "dentro_margem": 0.0,
+   "fora_top1": 0.9028655290603638,
+   "fora_margem": 0.009584605693817139,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "IN RFB nº 1.500, de 2014.txt"
+  },
+  {
+   "numero": "664",
+   "dentro_top1": 0.8855146169662476,
+   "dentro_margem": 0.0003059506416320801,
+   "fora_top1": 0.8852086663246155,
+   "fora_margem": 5.251169204711914e-05,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Decreto nº 9.580, de 22 de novembro de 2018.txt"
+  },
+  {
+   "numero": "507",
+   "dentro_top1": 0.9164779186248779,
+   "dentro_margem": 0.0042476654052734375,
+   "fora_top1": 0.9113694429397583,
+   "fora_margem": 0.0037026405334472656,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Lei nº 8.383.txt"
+  },
+  {
+   "numero": "277",
+   "dentro_top1": 0.898447573184967,
+   "dentro_margem": 0.006172299385070801,
+   "fora_top1": 0.898447573184967,
+   "fora_margem": 0.00711590051651001,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Lei nº 11.482.txt"
+  },
+  {
+   "numero": "698",
+   "dentro_top1": 0.915539026260376,
+   "dentro_margem": 0.01022648811340332,
+   "fora_top1": 0.915539026260376,
+   "fora_margem": 0.04131108522415161,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Decreto nº 9.580, de 22 de novembro de 2018.txt"
+  },
+  {
+   "numero": "187",
+   "dentro_top1": 0.8909661173820496,
+   "dentro_margem": 0.001529097557067871,
+   "fora_top1": 0.8909661173820496,
+   "fora_margem": 0.001529097557067871,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Lei nº 12.618.txt"
+  },
+  {
+   "numero": "380",
+   "dentro_top1": 0.9138097763061523,
+   "dentro_margem": 0.0,
+   "fora_top1": 0.9138097763061523,
+   "fora_margem": 0.00917959213256836,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "IN RFB nº 1.500, de 2014.txt"
+  },
+  {
+   "numero": "188",
+   "dentro_top1": 0.9025049209594727,
+   "dentro_margem": 0.00767970085144043,
+   "fora_top1": 0.8679320812225342,
+   "fora_margem": 0.0015150904655456543,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Parecer nº 93 2018 DECOR CGU AGU.txt"
+  },
+  {
+   "numero": "130",
+   "dentro_top1": 0.886138379573822,
+   "dentro_margem": 0.0019535422325134277,
+   "fora_top1": 0.886138379573822,
+   "fora_margem": 0.0019535422325134277,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Instrução Normativa RFB nº 1.558, de 31 de março de 2015.txt"
+  },
+  {
+   "numero": "318",
+   "dentro_top1": 0.8975152969360352,
+   "dentro_margem": 0.006569266319274902,
+   "fora_top1": 0.8975152969360352,
+   "fora_margem": 0.006569266319274902,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Decreto nº 9.580, de 22 de novembro de 2018.txt"
+  },
+  {
+   "numero": "195",
+   "dentro_top1": 0.887823760509491,
+   "dentro_margem": 0.0006808638572692871,
+   "fora_top1": 0.887823760509491,
+   "fora_margem": 0.0006808638572692871,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Lei nº 11.051.txt"
+  },
+  {
+   "numero": "423",
+   "dentro_top1": 0.8996531367301941,
+   "dentro_margem": 0.008068501949310303,
+   "fora_top1": 0.8996531367301941,
+   "fora_margem": 0.008068501949310303,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Decreto nº 9.580, de 22 de novembro de 2018.txt"
+  },
+  {
+   "numero": "134",
+   "dentro_top1": 0.8956432938575745,
+   "dentro_margem": 0.002145528793334961,
+   "fora_top1": 0.8930408954620361,
+   "fora_margem": 0.003982424736022949,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Instrução Normativa RFB nº 1.558, de 31 de março de 2015.txt"
+  },
+  {
+   "numero": "106",
+   "dentro_top1": 0.8998595476150513,
+   "dentro_margem": 0.010210812091827393,
+   "fora_top1": 0.8896487355232239,
+   "fora_margem": 0.007246434688568115,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Lei nº 11.051.txt"
+  },
+  {
+   "numero": "476",
+   "dentro_top1": 0.8733720779418945,
+   "dentro_margem": 0.004181802272796631,
+   "fora_top1": 0.8691902756690979,
+   "fora_margem": 0.00021648406982421875,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Instrução Normativa RFB nº 2.066.txt"
+  },
+  {
+   "numero": "303",
+   "dentro_top1": 0.8912131786346436,
+   "dentro_margem": 0.0005491971969604492,
+   "fora_top1": 0.8906639814376831,
+   "fora_margem": 0.0006114840507507324,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Lei nº 12.249.txt"
+  },
+  {
+   "numero": "378",
+   "dentro_top1": 0.8963156938552856,
+   "dentro_margem": 0.002472519874572754,
+   "fora_top1": 0.8963156938552856,
+   "fora_margem": 0.002472519874572754,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Instrução Normativa RFB nº 1.717.txt"
+  },
+  {
+   "numero": "069",
+   "dentro_top1": 0.9084581136703491,
+   "dentro_margem": 0.0020651817321777344,
+   "fora_top1": 0.9063929319381714,
+   "fora_margem": 0.0012099742889404297,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Instrução Normativa RFB nº 1.717.txt"
+  },
+  {
+   "numero": "231",
+   "dentro_top1": 0.8768243193626404,
+   "dentro_margem": 0.0,
+   "fora_top1": 0.8768243193626404,
+   "fora_margem": 0.0,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Acordo para Evitar a Dupla Tributação em Matéria de Impostos sobre a Renda e o Capital firmado entre o Brasil e a Alemanha.txt"
+  },
+  {
+   "numero": "275",
+   "dentro_top1": 0.9066495895385742,
+   "dentro_margem": 0.003368973731994629,
+   "fora_top1": 0.9066495895385742,
+   "fora_margem": 0.003368973731994629,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Lei nº 11.482.txt"
+  },
+  {
+   "numero": "208",
+   "dentro_top1": 0.894971489906311,
+   "dentro_margem": 0.0077779293060302734,
+   "fora_top1": 0.894971489906311,
+   "fora_margem": 0.0077779293060302734,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Lei nº 11.196.txt"
+  },
+  {
+   "numero": "415",
+   "dentro_top1": 0.8822864890098572,
+   "dentro_margem": 0.006560862064361572,
+   "fora_top1": 0.8822864890098572,
+   "fora_margem": 0.006560862064361572,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Instrução Normativa RFB nº 83.txt"
+  },
+  {
+   "numero": "442",
+   "dentro_top1": 0.8837588429450989,
+   "dentro_margem": 0.0005179643630981445,
+   "fora_top1": 0.8837588429450989,
+   "fora_margem": 0.002866208553314209,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Lei nº 8.383.txt"
+  },
+  {
+   "numero": "634",
+   "dentro_top1": 0.8939535617828369,
+   "dentro_margem": 0.013661980628967285,
+   "fora_top1": 0.8939535617828369,
+   "fora_margem": 0.013661980628967285,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Decreto nº 9.580, de 22 de novembro de 2018.txt"
+  },
+  {
+   "numero": "137",
+   "dentro_top1": 0.8990652561187744,
+   "dentro_margem": 0.0010635852813720703,
+   "fora_top1": 0.8990652561187744,
+   "fora_margem": 0.0010635852813720703,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Lei nº 12.973.txt"
+  },
+  {
+   "numero": "673",
+   "dentro_top1": 0.8812240958213806,
+   "dentro_margem": 0.0,
+   "fora_top1": 0.8812240958213806,
+   "fora_margem": 0.0,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Instrução Normativa RFB nº 1.500.txt"
+  },
+  {
+   "numero": "370",
+   "dentro_top1": 0.9027956128120422,
+   "dentro_margem": 0.0,
+   "fora_top1": 0.9027956128120422,
+   "fora_margem": 0.0006677508354187012,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "IN RFB nº 1.500, de 2014.txt"
+  },
+  {
+   "numero": "306",
+   "dentro_top1": 0.8972933292388916,
+   "dentro_margem": 0.000583946704864502,
+   "fora_top1": 0.8972933292388916,
+   "fora_margem": 0.000583946704864502,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Lei nº 10.865.txt"
+  },
+  {
+   "numero": "280",
+   "dentro_top1": 0.9133213758468628,
+   "dentro_margem": 0.015824437141418457,
+   "fora_top1": 0.9133213758468628,
+   "fora_margem": 0.021880507469177246,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Parecer PGFN nº 701 2016.txt"
+  },
+  {
+   "numero": "600",
+   "dentro_top1": 0.8802646994590759,
+   "dentro_margem": 0.002423703670501709,
+   "fora_top1": 0.8802646994590759,
+   "fora_margem": 0.002423703670501709,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Lei nº 13.043.txt"
+  },
+  {
+   "numero": "336",
+   "dentro_top1": 0.9004139304161072,
+   "dentro_margem": 0.0025754570960998535,
+   "fora_top1": 0.9004139304161072,
+   "fora_margem": 0.0025754570960998535,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Lei nº 9.250, de 26 de dezembro de 1995.txt"
+  },
+  {
+   "numero": "178",
+   "dentro_top1": 0.8906831741333008,
+   "dentro_margem": 0.0045632123947143555,
+   "fora_top1": 0.8771634101867676,
+   "fora_margem": 0.0028290748596191406,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Decreto nº 9.580, de 22 de novembro de 2018.txt"
+  },
+  {
+   "numero": "043",
+   "dentro_top1": 0.8938485383987427,
+   "dentro_margem": 0.004446864128112793,
+   "fora_top1": 0.8938485383987427,
+   "fora_margem": 0.004446864128112793,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Decreto nº 9.580, de 22 de novembro de 2018.txt"
+  },
+  {
+   "numero": "560",
+   "dentro_top1": 0.8863072395324707,
+   "dentro_margem": 0.00011056661605834961,
+   "fora_top1": 0.8861966729164124,
+   "fora_margem": 0.005851864814758301,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Lei nº 9.532.txt"
+  },
+  {
+   "numero": "637",
+   "dentro_top1": 0.9189238548278809,
+   "dentro_margem": 0.01133805513381958,
+   "fora_top1": 0.9036009311676025,
+   "fora_margem": 0.004448115825653076,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Lei nº 9.393.txt"
+  },
+  {
+   "numero": "368",
+   "dentro_top1": 0.9098891019821167,
+   "dentro_margem": 0.0,
+   "fora_top1": 0.9098891019821167,
+   "fora_margem": 0.009042024612426758,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "IN RFB nº 1.500, de 2014.txt"
+  },
+  {
+   "numero": "635",
+   "dentro_top1": 0.8910783529281616,
+   "dentro_margem": 0.0024499893188476562,
+   "fora_top1": 0.8830905556678772,
+   "fora_margem": 0.018809378147125244,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Instrução Normativa SRF nº 84, de 11 de outubro de 2001.txt"
+  },
+  {
+   "numero": "012",
+   "dentro_top1": 0.8735767006874084,
+   "dentro_margem": 0.003204524517059326,
+   "fora_top1": 0.8735767006874084,
+   "fora_margem": 0.004918515682220459,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Lei nº 10.451.txt"
+  },
+  {
+   "numero": "064",
+   "dentro_top1": 0.88078773021698,
+   "dentro_margem": 0.0009529590606689453,
+   "fora_top1": 0.88078773021698,
+   "fora_margem": 0.005085408687591553,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Instrução Normativa RFB nº 1.717.txt"
+  },
+  {
+   "numero": "509",
+   "dentro_top1": 0.9037746787071228,
+   "dentro_margem": 0.01744520664215088,
+   "fora_top1": 0.8863294720649719,
+   "fora_margem": 0.00406116247177124,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Instrução Normativa RFB nº 83.txt"
+  },
+  {
+   "numero": "714",
+   "dentro_top1": 0.8940213918685913,
+   "dentro_margem": 0.010125696659088135,
+   "fora_top1": 0.8768395185470581,
+   "fora_margem": 0.003420531749725342,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Lei nº 11.051.txt"
+  },
+  {
+   "numero": "255",
+   "dentro_top1": 0.8831052780151367,
+   "dentro_margem": 0.0026873350143432617,
+   "fora_top1": 0.8831052780151367,
+   "fora_margem": 0.0026873350143432617,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Lei nº 1.381.txt"
+  },
+  {
+   "numero": "504",
+   "dentro_top1": 0.9062527418136597,
+   "dentro_margem": 0.0015463829040527344,
+   "fora_top1": 0.9047063589096069,
+   "fora_margem": 0.00034689903259277344,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Instrução Normativa RFB nº 2.178.txt"
+  },
+  {
+   "numero": "573",
+   "dentro_top1": 0.9201391339302063,
+   "dentro_margem": 0.00891202688217163,
+   "fora_top1": 0.905074954032898,
+   "fora_margem": 0.004576563835144043,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Instrução Normativa RFB nº 208.txt"
+  },
+  {
+   "numero": "548",
+   "dentro_top1": 0.9235618114471436,
+   "dentro_margem": 0.019191741943359375,
+   "fora_top1": 0.9043700695037842,
+   "fora_margem": 0.013545453548431396,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Instrução Normativa SRF nº 84, de 11 de outubro de 2001.txt"
+  },
+  {
+   "numero": "481",
+   "dentro_top1": 0.8618700504302979,
+   "dentro_margem": 0.0003872513771057129,
+   "fora_top1": 0.8618700504302979,
+   "fora_margem": 0.0003872513771057129,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Parecer Normativo CST nº 68, de 14 de setembro de 1976.txt"
+  },
+  {
+   "numero": "433",
+   "dentro_top1": 0.8798540830612183,
+   "dentro_margem": 0.0010476112365722656,
+   "fora_top1": 0.8798540830612183,
+   "fora_margem": 0.0010476112365722656,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Lei nº 5.844.txt"
+  },
+  {
+   "numero": "001",
+   "dentro_top1": 0.9050120115280151,
+   "dentro_margem": 0.014732122421264648,
+   "fora_top1": 0.8882977366447449,
+   "fora_margem": 0.005660593509674072,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Ato Declaratório Executivo RFB nº 2, de 6 de março de 2024.txt"
+  },
+  {
+   "numero": "416",
+   "dentro_top1": 0.8813612461090088,
+   "dentro_margem": 0.00083160400390625,
+   "fora_top1": 0.8813612461090088,
+   "fora_margem": 0.00083160400390625,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Lei nº 12.973.txt"
+  },
+  {
+   "numero": "314",
+   "dentro_top1": 0.8780924677848816,
+   "dentro_margem": 0.0,
+   "fora_top1": 0.8780924677848816,
+   "fora_margem": 0.0,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Lei nº 8.981.txt"
+  },
+  {
+   "numero": "574",
+   "dentro_top1": 0.8909966945648193,
+   "dentro_margem": 0.009514570236206055,
+   "fora_top1": 0.8636168837547302,
+   "fora_margem": 0.001807093620300293,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Ato Declaratório SRF nº 3.txt"
+  },
+  {
+   "numero": "603",
+   "dentro_top1": 0.9000581502914429,
+   "dentro_margem": 0.00341951847076416,
+   "fora_top1": 0.8813961148262024,
+   "fora_margem": 0.0005450844764709473,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Lei nº 8.541.txt"
+  },
+  {
+   "numero": "217",
+   "dentro_top1": 0.8983386754989624,
+   "dentro_margem": 0.0,
+   "fora_top1": 0.8983386754989624,
+   "fora_margem": 0.0,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Instrução Normativa RFB nº 1.500.txt"
+  },
+  {
+   "numero": "167",
+   "dentro_top1": 0.9084086418151855,
+   "dentro_margem": 0.005207359790802002,
+   "fora_top1": 0.9084086418151855,
+   "fora_margem": 0.005207359790802002,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Instrução Normativa RFB nº 2.178.txt"
+  },
+  {
+   "numero": "515",
+   "dentro_top1": 0.8978081941604614,
+   "dentro_margem": 0.006163597106933594,
+   "fora_top1": 0.8916445970535278,
+   "fora_margem": 0.0020919442176818848,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Lei nº 13.043.txt"
+  },
+  {
+   "numero": "213",
+   "dentro_top1": 0.8931707143783569,
+   "dentro_margem": 0.0008533000946044922,
+   "fora_top1": 0.8931707143783569,
+   "fora_margem": 0.0008533000946044922,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Parecer Normativo Cosit nº 4, de 3 de novembro de 1995.txt"
+  },
+  {
+   "numero": "500",
+   "dentro_top1": 0.897856593132019,
+   "dentro_margem": 0.005707859992980957,
+   "fora_top1": 0.8872642517089844,
+   "fora_margem": 0.0010732412338256836,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Solução de Consulta Interna Cosit nº 10, de 5 de junho de 2014.txt"
+  },
+  {
+   "numero": "605",
+   "dentro_top1": 0.8899123072624207,
+   "dentro_margem": 0.00011199712753295898,
+   "fora_top1": 0.8899123072624207,
+   "fora_margem": 0.00011199712753295898,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Instrução Normativa RFB nº 81.txt"
+  },
+  {
+   "numero": "045",
+   "dentro_top1": 0.8833680748939514,
+   "dentro_margem": 0.0,
+   "fora_top1": 0.8833680748939514,
+   "fora_margem": 0.0,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "IN RFB nº 1.500, de 2014.txt"
+  },
+  {
+   "numero": "699",
+   "dentro_top1": 0.8772475719451904,
+   "dentro_margem": 0.000921785831451416,
+   "fora_top1": 0.8772475719451904,
+   "fora_margem": 0.000921785831451416,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Resolução CGPC nº 26, de 29 de setembro de 2008.txt"
+  },
+  {
+   "numero": "388",
+   "dentro_top1": 0.883094072341919,
+   "dentro_margem": 0.004580974578857422,
+   "fora_top1": 0.883094072341919,
+   "fora_margem": 0.004580974578857422,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Decreto nº 9.580, de 22 de novembro de 2018.txt"
+  },
+  {
+   "numero": "148",
+   "dentro_top1": 0.8941121101379395,
+   "dentro_margem": 0.0014798641204833984,
+   "fora_top1": 0.8941121101379395,
+   "fora_margem": 0.012317955493927002,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Lei nº 9.481.txt"
+  },
+  {
+   "numero": "164",
+   "dentro_top1": 0.8892034888267517,
+   "dentro_margem": 0.0006768703460693359,
+   "fora_top1": 0.8892034888267517,
+   "fora_margem": 0.0037328004837036133,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Instrução Normativa RFB nº 2.178.txt"
+  },
+  {
+   "numero": "559",
+   "dentro_top1": 0.8875402212142944,
+   "dentro_margem": 0.0,
+   "fora_top1": 0.8875402212142944,
+   "fora_margem": 0.0,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Instrução Normativa RFB nº 1.500.txt"
+  },
+  {
+   "numero": "103",
+   "dentro_top1": 0.8868680000305176,
+   "dentro_margem": 0.005024075508117676,
+   "fora_top1": 0.8818439245223999,
+   "fora_margem": 0.00017970800399780273,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Lei nº 13.105.txt"
+  },
+  {
+   "numero": "628",
+   "dentro_top1": 0.8855295181274414,
+   "dentro_margem": 0.002174973487854004,
+   "fora_top1": 0.8855295181274414,
+   "fora_margem": 0.005047917366027832,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Decreto nº 9.580, de 22 de novembro de 2018.txt"
+  },
+  {
+   "numero": "366",
+   "dentro_top1": 0.9003673791885376,
+   "dentro_margem": 0.0,
+   "fora_top1": 0.9003673791885376,
+   "fora_margem": 0.009513616561889648,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "IN RFB nº 1.500, de 2014.txt"
+  },
+  {
+   "numero": "283",
+   "dentro_top1": 0.8943365216255188,
+   "dentro_margem": 0.002678811550140381,
+   "fora_top1": 0.8943365216255188,
+   "fora_margem": 0.009445011615753174,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Lei nº 8.383.txt"
+  },
+  {
+   "numero": "063",
+   "dentro_top1": 0.9095190167427063,
+   "dentro_margem": 0.008593440055847168,
+   "fora_top1": 0.9001995921134949,
+   "fora_margem": 0.0028547048568725586,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Ato Declaratório Executivo RFB nº 2, de 6 de março de 2024.txt"
+  },
+  {
+   "numero": "713",
+   "dentro_top1": 0.8894450664520264,
+   "dentro_margem": 0.0007773637771606445,
+   "fora_top1": 0.8894450664520264,
+   "fora_margem": 0.0007773637771606445,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Lei nº 11.051.txt"
+  },
+  {
+   "numero": "210",
+   "dentro_top1": 0.8828139305114746,
+   "dentro_margem": 0.0007516741752624512,
+   "fora_top1": 0.8828139305114746,
+   "fora_margem": 0.0007516741752624512,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Lei nº 13.254.txt"
+  },
+  {
+   "numero": "608",
+   "dentro_top1": 0.8851534724235535,
+   "dentro_margem": 0.0027633309364318848,
+   "fora_top1": 0.8851534724235535,
+   "fora_margem": 0.0027633309364318848,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Lei nº 123.txt"
+  },
+  {
+   "numero": "327",
+   "dentro_top1": 0.8961310386657715,
+   "dentro_margem": 0.003037750720977783,
+   "fora_top1": 0.8961310386657715,
+   "fora_margem": 0.007142066955566406,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Lei nº 8.541.txt"
+  },
+  {
+   "numero": "312",
+   "dentro_top1": 0.8893647789955139,
+   "dentro_margem": 0.006668269634246826,
+   "fora_top1": 0.8893647789955139,
+   "fora_margem": 0.006668269634246826,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Lei nº 11.196.txt"
+  },
+  {
+   "numero": "079",
+   "dentro_top1": 0.8862574100494385,
+   "dentro_margem": 0.006663024425506592,
+   "fora_top1": 0.8771253824234009,
+   "fora_margem": 0.002702474594116211,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Instrução Normativa RFB nº 1.717.txt"
+  },
+  {
+   "numero": "200",
+   "dentro_top1": 0.8778274059295654,
+   "dentro_margem": 0.003067612648010254,
+   "fora_top1": 0.8778274059295654,
+   "fora_margem": 0.003067612648010254,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Instrução Normativa RFB nº 1.717.txt"
+  },
+  {
+   "numero": "678",
+   "dentro_top1": 0.8848745822906494,
+   "dentro_margem": 0.0017431378364562988,
+   "fora_top1": 0.8831314444541931,
+   "fora_margem": 0.000812232494354248,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Instrução Normativa RFB nº 1.997, de 21 de novembro de 2019.txt"
+  },
+  {
+   "numero": "194",
+   "dentro_top1": 0.8935761451721191,
+   "dentro_margem": 0.003707408905029297,
+   "fora_top1": 0.8935761451721191,
+   "fora_margem": 0.003707408905029297,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Decreto nº 9.580, de 22 de novembro de 2018.txt"
+  },
+  {
+   "numero": "501",
+   "dentro_top1": 0.9319448471069336,
+   "dentro_margem": 0.03558015823364258,
+   "fora_top1": 0.896364688873291,
+   "fora_margem": 0.011989951133728027,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Lei nº 8.134.txt"
+  },
+  {
+   "numero": "094",
+   "dentro_top1": 0.8793573379516602,
+   "dentro_margem": 0.005049765110015869,
+   "fora_top1": 0.8661631345748901,
+   "fora_margem": 0.0008686184883117676,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Instrução Normativa RFB nº 2.055.txt"
+  },
+  {
+   "numero": "667",
+   "dentro_top1": 0.8654245138168335,
+   "dentro_margem": 0.0058740973472595215,
+   "fora_top1": 0.8570256233215332,
+   "fora_margem": 0.0051223039627075195,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "Lei nº 6.015.txt"
+  },
+  {
+   "numero": "643",
+   "dentro_top1": 0.8871160745620728,
+   "dentro_margem": 0.007182121276855469,
+   "fora_top1": 0.8871160745620728,
+   "fora_margem": 0.007182121276855469,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Declaração sobre Operações Imobiliárias (DOI).txt"
+  },
+  {
+   "numero": "565",
+   "dentro_top1": 0.8877744674682617,
+   "dentro_margem": 0.0076035261154174805,
+   "fora_top1": 0.8877744674682617,
+   "fora_margem": 0.0076035261154174805,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Lei nº 8.383.txt"
+  },
+  {
+   "numero": "362",
+   "dentro_top1": 0.8925766944885254,
+   "dentro_margem": 0.006386160850524902,
+   "fora_top1": 0.8850147128105164,
+   "fora_margem": 0.0,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "IN RFB nº 1.500, de 2014.txt"
+  },
+  {
+   "numero": "680",
+   "dentro_top1": 0.9049977660179138,
+   "dentro_margem": 0.0014576911926269531,
+   "fora_top1": 0.9049977660179138,
+   "fora_margem": 0.0014576911926269531,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Lei nº 7.713.txt"
+  },
+  {
+   "numero": "557",
+   "dentro_top1": 0.8894240856170654,
+   "dentro_margem": 0.0022817254066467285,
+   "fora_top1": 0.8871423602104187,
+   "fora_margem": 0.0036576390266418457,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Instrução Normativa SRF nº 84, de 11 de outubro de 2001.txt"
+  },
+  {
+   "numero": "407",
+   "dentro_top1": 0.8938150405883789,
+   "dentro_margem": 0.0002567172050476074,
+   "fora_top1": 0.8938150405883789,
+   "fora_margem": 0.0002567172050476074,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Lei nº 4.506.txt"
+  },
+  {
+   "numero": "665",
+   "dentro_top1": 0.8751593828201294,
+   "dentro_margem": 0.008549094200134277,
+   "fora_top1": 0.8751593828201294,
+   "fora_margem": 0.01039499044418335,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Lei nº 1.381.txt"
+  },
+  {
+   "numero": "399",
+   "dentro_top1": 0.8845502138137817,
+   "dentro_margem": 0.00017547607421875,
+   "fora_top1": 0.8845502138137817,
+   "fora_margem": 0.00017547607421875,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Decreto nº 9.580, de 22 de novembro de 2018.txt"
+  },
+  {
+   "numero": "192",
+   "dentro_top1": 0.9115747809410095,
+   "dentro_margem": 0.008801400661468506,
+   "fora_top1": 0.8993387818336487,
+   "fora_margem": 0.011061012744903564,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "IN RFB nº 1.500, de 2014.txt"
+  },
+  {
+   "numero": "281",
+   "dentro_top1": 0.897667646408081,
+   "dentro_margem": 0.00040024518966674805,
+   "fora_top1": 0.897667646408081,
+   "fora_margem": 0.00040024518966674805,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Instrução Normativa RFB nº 2.060.txt"
+  },
+  {
+   "numero": "621",
+   "dentro_top1": 0.8989370465278625,
+   "dentro_margem": 0.018215954303741455,
+   "fora_top1": 0.8989370465278625,
+   "fora_margem": 0.01891082525253296,
+   "gold_artigo_no_top5_dentro": false,
+   "fora_top1_doc": "Instrução Normativa RFB nº 208.txt"
+  },
+  {
+   "numero": "404",
+   "dentro_top1": 0.9070544242858887,
+   "dentro_margem": 0.0,
+   "fora_top1": 0.9070544242858887,
+   "fora_margem": 0.011301159858703613,
+   "gold_artigo_no_top5_dentro": true,
+   "fora_top1_doc": "IN RFB nº 1.500, de 2014.txt"
+  }
+ ],
+ "comparacao_LLM_E17_E18": {
+  "1.7b_recusa_dentro_fora": [
+   0.51,
+   0.52
+  ],
+  "0.6b": [
+   0.52,
+   0.55
+  ],
+  "4b": [
+   0.04,
+   0.02
+  ]
+ }
+}

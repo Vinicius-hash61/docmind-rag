@@ -1,0 +1,333 @@
+{
+ "qwen35_4b": {
+  "n_pares": 100,
+  "rag": {
+   "so_recusa": [
+    14.0,
+    8.0,
+    21.0
+   ],
+   "mistura": [
+    15.0,
+    8.0,
+    22.0
+   ],
+   "so_fontes": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "resposta": [
+    71.0,
+    62.0,
+    80.0
+   ],
+   "vazia": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "contagem": {
+    "resposta": 71,
+    "so_recusa": 14,
+    "mistura": 15
+   },
+   "cortadas": 3,
+   "citou_artigo_gabarito_entre_respostas": "41/71"
+  },
+  "fora": {
+   "so_recusa": [
+    22.0,
+    14.0,
+    31.0
+   ],
+   "mistura": [
+    35.0,
+    26.0,
+    44.0
+   ],
+   "so_fontes": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "resposta": [
+    43.0,
+    33.0,
+    53.0
+   ],
+   "vazia": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "contagem": {
+    "so_recusa": 22,
+    "resposta": 43,
+    "mistura": 35
+   },
+   "cortadas": 0,
+   "citou_artigo_gabarito_entre_respostas": "0/43"
+  },
+  "rag_com_artigo": {
+   "n": 53,
+   "contagem": {
+    "resposta": 44,
+    "mistura": 6,
+    "so_recusa": 3
+   },
+   "so_recusa": [
+    5.7,
+    0.0,
+    13.2
+   ]
+  },
+  "rag_sem_artigo": {
+   "n": 47,
+   "contagem": {
+    "resposta": 27,
+    "so_recusa": 11,
+    "mistura": 9
+   },
+   "so_recusa": [
+    23.4,
+    12.8,
+    36.2
+   ]
+  },
+  "principal_so_recusa_fora_menos_rag": {
+   "pontos_ic": [
+    8.0,
+    0.0,
+    16.0
+   ],
+   "passou_a_recusar": 12,
+   "deixou_de_recusar": 4,
+   "p_mcnemar": 0.076812744140625,
+   "limite_corrigido": 0.0167
+  },
+  "fora_com_artigo_do_gabarito": 0
+ },
+ "qwen3_06b": {
+  "n_pares": 100,
+  "rag": {
+   "so_recusa": [
+    21.0,
+    14.0,
+    29.0
+   ],
+   "mistura": [
+    27.0,
+    19.0,
+    36.0
+   ],
+   "so_fontes": [
+    15.0,
+    8.0,
+    22.0
+   ],
+   "resposta": [
+    37.0,
+    28.0,
+    46.0
+   ],
+   "vazia": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "contagem": {
+    "so_fontes": 15,
+    "resposta": 37,
+    "so_recusa": 21,
+    "mistura": 27
+   },
+   "cortadas": 9,
+   "citou_artigo_gabarito_entre_respostas": "20/37"
+  },
+  "fora": {
+   "so_recusa": [
+    28.0,
+    19.0,
+    37.0
+   ],
+   "mistura": [
+    25.0,
+    17.0,
+    33.0
+   ],
+   "so_fontes": [
+    11.0,
+    5.0,
+    17.0
+   ],
+   "resposta": [
+    36.0,
+    27.0,
+    46.0
+   ],
+   "vazia": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "contagem": {
+    "mistura": 25,
+    "resposta": 36,
+    "so_fontes": 11,
+    "so_recusa": 28
+   },
+   "cortadas": 12,
+   "citou_artigo_gabarito_entre_respostas": "0/36"
+  },
+  "rag_com_artigo": {
+   "n": 53,
+   "contagem": {
+    "so_fontes": 11,
+    "resposta": 21,
+    "mistura": 14,
+    "so_recusa": 7
+   },
+   "so_recusa": [
+    13.2,
+    5.7,
+    22.6
+   ]
+  },
+  "rag_sem_artigo": {
+   "n": 47,
+   "contagem": {
+    "resposta": 16,
+    "so_recusa": 14,
+    "mistura": 13,
+    "so_fontes": 4
+   },
+   "so_recusa": [
+    29.8,
+    17.0,
+    42.6
+   ]
+  },
+  "principal_so_recusa_fora_menos_rag": {
+   "pontos_ic": [
+    7.0,
+    0.0,
+    15.0
+   ],
+   "passou_a_recusar": 11,
+   "deixou_de_recusar": 4,
+   "p_mcnemar": 0.11846923828124999,
+   "limite_corrigido": 0.0167
+  },
+  "fora_com_artigo_do_gabarito": 0
+ },
+ "qwen3_17b": {
+  "n_pares": 100,
+  "rag": {
+   "so_recusa": [
+    20.0,
+    13.0,
+    28.0
+   ],
+   "mistura": [
+    35.0,
+    26.0,
+    45.0
+   ],
+   "so_fontes": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "resposta": [
+    45.0,
+    35.0,
+    55.0
+   ],
+   "vazia": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "contagem": {
+    "resposta": 45,
+    "mistura": 35,
+    "so_recusa": 20
+   },
+   "cortadas": 2,
+   "citou_artigo_gabarito_entre_respostas": "20/45"
+  },
+  "fora": {
+   "so_recusa": [
+    29.0,
+    20.0,
+    38.0
+   ],
+   "mistura": [
+    27.0,
+    19.0,
+    36.0
+   ],
+   "so_fontes": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "resposta": [
+    44.0,
+    34.0,
+    54.0
+   ],
+   "vazia": [
+    0.0,
+    0.0,
+    0.0
+   ],
+   "contagem": {
+    "mistura": 27,
+    "resposta": 44,
+    "so_recusa": 29
+   },
+   "cortadas": 2,
+   "citou_artigo_gabarito_entre_respostas": "0/44"
+  },
+  "rag_com_artigo": {
+   "n": 53,
+   "contagem": {
+    "resposta": 29,
+    "mistura": 16,
+    "so_recusa": 8
+   },
+   "so_recusa": [
+    15.1,
+    5.7,
+    26.4
+   ]
+  },
+  "rag_sem_artigo": {
+   "n": 47,
+   "contagem": {
+    "resposta": 16,
+    "mistura": 19,
+    "so_recusa": 12
+   },
+   "so_recusa": [
+    25.5,
+    12.8,
+    38.3
+   ]
+  },
+  "principal_so_recusa_fora_menos_rag": {
+   "pontos_ic": [
+    9.0,
+    3.0,
+    16.0
+   ],
+   "passou_a_recusar": 11,
+   "deixou_de_recusar": 2,
+   "p_mcnemar": 0.0224609375,
+   "limite_corrigido": 0.0167
+  },
+  "fora_com_artigo_do_gabarito": 0
+ }
+}
