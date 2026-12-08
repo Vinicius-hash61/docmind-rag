@@ -1,0 +1,46 @@
+perguntas: 533
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights:   4%|▍         | 8/199 [00:00<00:03, 60.48it/s]Loading weights:  10%|▉         | 19/199 [00:00<00:02, 83.78it/s]Loading weights:  82%|████████▏ | 163/199 [00:00<00:00, 651.87it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 577.05it/s]
+C:\Users\vvini\AI_WEEKEND_BOOTCAMP\.venv\Lib\site-packages\huggingface_hub\file_download.py:149: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\vvini\.cache\huggingface\hub\models--BAAI--bge-reranker-v2-m3. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+C:\Users\vvini\AI_WEEKEND_BOOTCAMP\.venv\Lib\site-packages\huggingface_hub\file_download.py:149: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\vvini\.cache\huggingface\hub. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+Loading weights:   0%|          | 0/393 [00:00<?, ?it/s]Loading weights:   2%|▏         | 6/393 [00:05<05:37,  1.15it/s]Loading weights:   2%|▏         | 9/393 [00:06<04:04,  1.57it/s]Loading weights:  16%|█▌        | 63/393 [00:06<00:19, 17.27it/s]Loading weights:  19%|█▉        | 76/393 [00:06<00:15, 20.68it/s]Loading weights:  23%|██▎       | 89/393 [00:06<00:11, 26.15it/s]Loading weights:  25%|██▌       | 100/393 [00:06<00:09, 30.24it/s]Loading weights:  28%|██▊       | 109/393 [00:07<00:08, 32.80it/s]Loading weights:  30%|██▉       | 117/393 [00:07<00:07, 36.97it/s]Loading weights:  32%|███▏      | 127/393 [00:07<00:06, 41.60it/s]Loading weights:  34%|███▍      | 134/393 [00:07<00:05, 44.09it/s]Loading weights:  38%|███▊      | 150/393 [00:07<00:04, 58.36it/s]Loading weights:  42%|████▏     | 164/393 [00:07<00:03, 72.23it/s]Loading weights:  44%|████▍     | 174/393 [00:07<00:03, 64.03it/s]Loading weights:  47%|████▋     | 183/393 [00:08<00:03, 60.75it/s]Loading weights:  50%|█████     | 197/393 [00:08<00:02, 75.24it/s]Loading weights:  53%|█████▎    | 207/393 [00:08<00:02, 64.04it/s]Loading weights:  55%|█████▍    | 215/393 [00:08<00:02, 63.09it/s]Loading weights:  58%|█████▊    | 229/393 [00:08<00:02, 78.78it/s]Loading weights:  61%|██████    | 239/393 [00:08<00:01, 81.95it/s]Loading weights:  63%|██████▎   | 249/393 [00:08<00:01, 84.68it/s]Loading weights:  66%|██████▌   | 259/393 [00:09<00:02, 66.23it/s]Loading weights:  68%|██████▊   | 267/393 [00:09<00:01, 63.98it/s]Loading weights:  70%|██████▉   | 275/393 [00:09<00:01, 67.20it/s]Loading weights:  72%|███████▏  | 283/393 [00:09<00:01, 65.27it/s]Loading weights:  74%|███████▍  | 290/393 [00:09<00:01, 66.25it/s]Loading weights:  76%|███████▌  | 297/393 [00:09<00:01, 60.98it/s]Loading weights:  80%|███████▉  | 313/393 [00:09<00:01, 78.82it/s]Loading weights:  82%|████████▏ | 322/393 [00:10<00:01, 69.86it/s]Loading weights:  85%|████████▌ | 335/393 [00:10<00:00, 80.15it/s]Loading weights:  88%|████████▊ | 344/393 [00:10<00:00, 76.46it/s]Loading weights:  90%|████████▉ | 352/393 [00:10<00:00, 63.70it/s]Loading weights:  92%|█████████▏| 360/393 [00:10<00:00, 60.60it/s]Loading weights:  95%|█████████▍| 372/393 [00:10<00:00, 73.60it/s]Loading weights:  97%|█████████▋| 381/393 [00:10<00:00, 70.28it/s]Loading weights: 100%|██████████| 393/393 [00:10<00:00, 35.89it/s]
+A2_bge_reranker_v2_m3 0 25 s
+A2_bge_reranker_v2_m3 100 1996 s
+A2_bge_reranker_v2_m3 200 4107 s
+A2_bge_reranker_v2_m3 300 6215 s
+A2_bge_reranker_v2_m3 400 8269 s
+A2_bge_reranker_v2_m3 500 10365 s
+C:\Users\vvini\AI_WEEKEND_BOOTCAMP\.venv\Lib\site-packages\huggingface_hub\file_download.py:149: UserWarning: `huggingface_hub` cache-system uses symlinks by default to efficiently store duplicated files but your machine does not support them in C:\Users\vvini\.cache\huggingface\hub\models--cross-encoder--mmarco-mMiniLMv2-L12-H384-v1. Caching files will still work but in a degraded version that might require more space on your disk. This warning can be disabled by setting the `HF_HUB_DISABLE_SYMLINKS_WARNING` environment variable. For more details, see https://huggingface.co/docs/huggingface_hub/how-to-cache#limitations.
+To support symlinks on Windows, you either need to activate Developer Mode or to run Python as an administrator. In order to activate developer mode, see this article: https://docs.microsoft.com/en-us/windows/apps/get-started/enable-your-device-for-development
+  warnings.warn(message)
+Loading weights:   0%|          | 0/201 [00:00<?, ?it/s]Loading weights:  33%|███▎      | 67/201 [00:00<00:00, 565.21it/s]Loading weights: 100%|██████████| 201/201 [00:00<00:00, 1420.11it/s]
+A2b_mmarco_minilm 0 3 s
+A2b_mmarco_minilm 100 46 s
+A2b_mmarco_minilm 200 92 s
+A2b_mmarco_minilm 300 138 s
+A2b_mmarco_minilm 400 182 s
+A2b_mmarco_minilm 500 228 s
+**Tabela E58 – Reordenar os 50 primeiros da busca híbrida (artigo, 533 perguntas).**
+
+| Sistema | Acerto@1 | Acerto@5 | Acerto@10 | MRR@10 | nDCG@10 | Tempo total (s) |
+|---|---|---|---|---|---|---|
+| A2_bge_reranker_v2_m3 | 31.3% | 62.5% | 71.1% | 0.443 | 0.289 | 11019.2 |
+| A2b_mmarco_minilm | 29.6% | 58.7% | 69.6% | 0.418 | 0.277 | 242.3 |
+| A1_hibrido | 21.9% | 56.1% | 65.7% | 0.367 | 0.251 | – |
+
+| Comparação com A1 | Medida | Só reordenado acerta | Só A1 acerta | p |
+|---|---|---|---|---|
+| A2_bge_reranker_v2_m3 | hit@1 | 87 | 37 | 8.3e-06 |
+| A2_bge_reranker_v2_m3 | hit@5 | 71 | 37 | 0.0014 |
+| A2_bge_reranker_v2_m3 | hit@10 | 50 | 21 | 0.00077 |
+| A2_bge_reranker_v2_m3 | nDCG@10 (dif. média, IC95) | +0.038 | +0.020 a +0.056 | – |
+| A2b_mmarco_minilm | hit@1 | 81 | 40 | 0.00024 |
+| A2b_mmarco_minilm | hit@5 | 61 | 47 | 0.21 |
+| A2b_mmarco_minilm | hit@10 | 45 | 24 | 0.015 |
+| A2b_mmarco_minilm | nDCG@10 (dif. média, IC95) | +0.026 | +0.009 a +0.043 | – |
+
+*Protocolo em reports/E58_protocolo.md; limite 0,025 para o acerto@5. Teto do reordenamento = acerto@50 do A1.*

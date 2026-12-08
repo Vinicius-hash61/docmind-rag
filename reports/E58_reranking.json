@@ -1,0 +1,84 @@
+{
+ "protocolo": "reports/E58_protocolo.md",
+ "n": 533,
+ "sistemas": {
+  "A2_bge_reranker_v2_m3": {
+   "modelo": "BAAI/bge-reranker-v2-m3",
+   "segundos_total": 11019.2,
+   "hit@1": 0.3133,
+   "hit@5": 0.6248,
+   "hit@10": 0.7111,
+   "hit@50": 0.8143,
+   "rr10": 0.443,
+   "ndcg10": 0.2886
+  },
+  "A2b_mmarco_minilm": {
+   "modelo": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+   "segundos_total": 242.3,
+   "hit@1": 0.2964,
+   "hit@5": 0.5872,
+   "hit@10": 0.6961,
+   "hit@50": 0.8143,
+   "rr10": 0.4177,
+   "ndcg10": 0.2769
+  },
+  "A1_hibrido": {
+   "hit@1": 0.2195,
+   "hit@5": 0.561,
+   "hit@10": 0.6567,
+   "hit@50": 0.8143,
+   "rr10": 0.3675,
+   "ndcg10": 0.251
+  }
+ },
+ "comparacoes": {
+  "A2_bge_reranker_v2_m3": {
+   "hit@1": {
+    "so_reordenado_acerta": 87,
+    "so_A1_acerta": 37,
+    "p_mcnemar": 8.274158969176748e-06
+   },
+   "hit@5": {
+    "so_reordenado_acerta": 71,
+    "so_A1_acerta": 37,
+    "p_mcnemar": 0.0013816410213383502
+   },
+   "hit@10": {
+    "so_reordenado_acerta": 50,
+    "so_A1_acerta": 21,
+    "p_mcnemar": 0.0007667649897412908
+   },
+   "ndcg10_dif": {
+    "media": 0.0376,
+    "ic95": [
+     0.0198,
+     0.0558
+    ]
+   }
+  },
+  "A2b_mmarco_minilm": {
+   "hit@1": {
+    "so_reordenado_acerta": 81,
+    "so_A1_acerta": 40,
+    "p_mcnemar": 0.00024421702449694437
+   },
+   "hit@5": {
+    "so_reordenado_acerta": 61,
+    "so_A1_acerta": 47,
+    "p_mcnemar": 0.21076579397878167
+   },
+   "hit@10": {
+    "so_reordenado_acerta": 45,
+    "so_A1_acerta": 24,
+    "p_mcnemar": 0.015432297453701269
+   },
+   "ndcg10_dif": {
+    "media": 0.0259,
+    "ic95": [
+     0.0091,
+     0.0433
+    ]
+   }
+  }
+ }
+}
