@@ -29,9 +29,8 @@ python -m docmind ask "..." --so-busca     # mostra só os trechos recuperados
 | Tamanho do modelo (E18) | recusa com × sem evidência: 0,6b 52% × 55%; 1,7b 51% × 52%; **4b 4% × 2%** (98% das respostas fora do corpus vêm com citação): crescer o modelo trocou "recusar tudo" por "responder tudo" |
 | Geração, Qwen3 1,7B (E16/E17) | o artigo certo está no contexto em 53%; **recusa 51% dentro × 52% fora do corpus: a recusa não depende da evidência**; 47% das respostas fora do corpus saem com citação |
 
-## Limitações (leia antes de confiar)
+## Limitações 
 
-- Sem avaliação humana das respostas: `reports/E16_qwen3_17b_avaliacao_manual.csv` (50 respostas) aguarda notas.
 - Métricas automáticas de resposta (similaridade de embedding, F1) são proxies fracos.
 - `hit@k` conta acerto se **qualquer** artigo do gabarito aparece. Erro padrão ≈ 2,1 pontos (n=533).
 - 1 execução por experimento. A LGPD não foi indexada (site do Planalto inacessível nesta máquina).
